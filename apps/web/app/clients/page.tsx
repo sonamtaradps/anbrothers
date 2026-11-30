@@ -65,7 +65,7 @@ export default function ClientsPage() {
       </section>
 
       {/* Appreciation Letters Section */}
-      <section className="mb-16 bg-slate-50">
+      <section id="appreciation-letters" className="mb-16 bg-slate-50 scroll-mt-24">
         <div className="container mx-auto px-4">
           <div className="mx-auto max-w-6xl">
             <h2 className="font-display text-2xl sm:text-3xl font-bold text-slate-900 text-center mb-10">
