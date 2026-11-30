@@ -1,6 +1,16 @@
 @AGENTS.md
 # Project: Interactive 3D Web Application
 
+## Design System: Architectural White (`[#FFFFFF](#)`) primary canvas, Warm Alabaster (`[#F8FAFC](#)`) secondary surfaces, `1px solid [#E2E8F0](#)` hairline borders, Deep Slate (`[#0F172A](#)`) headings, Muted Slate (`[#475569](#)`) copy, Industrial Teal (`[#0D9488](#)`) primary accents, Safety Amber (`[#D97706](#)`) highlights. Top Hero uses `norva-staffing-hero` conversion layout + `axle-journey` scroll-scrubbed 3D stage; below-hero sections use `arc-summit` editorial proof cards.
+
+## Zero-Hallucination Rule (Company Profile 8.0 Only):
+- **Entity:** A.N. Brothers (partnership founded 2021), carrying forward 30+ years of legacy from sister/father's firm Unique Color Contractors (est. 1995 / trusted since 2002). Address: A-5, Patel Super Market, Station Road, Bharuch - 392012. Phones: `+91 9725013450`, `+91 8264561382`. Email: `anbrothers2021@gmail.com`.
+- **Certifications & Statutory IDs:** `ISO 9001:2015`, `ISO 14001:2015`, `ISO 45001:2018` | PAN `ABVFA4166B` | GST `24ABVFA4166B1ZI` | ESIC `38000550870000606` | PF `SRBRH2624519009`.
+- **Verified Metrics:** `30+ Years` Legacy (Since 1995) | `15,00,000+ Sq. Ft.` Painting Completed (Spectrum Dyes & Chemicals Pvt. Ltd., 14 Aug 2024) | `3,000+ Tons` Sandblasting & `1,50,000 Sq. Meter` Painting (NPICSL, 30 Jul 2024) | `Triple ISO` Certified (`9001 · 14001 · 45001`).
+- **Only 4 Services:** (1) Industrial Painting Services, (2) Sandblasting Services, (3) Project Work & Maintenance Work, (4) Residential Painting Work. NEVER invent API 653, BS 476, UL 1709, EN 13813, NACE/SSPC inspectors, Fireproofing, MMA Flooring, or RAL codes.
+- **Only 12 Clients:** Spectrum Auxichem Pvt. Ltd., Spectrum Dyes and Chemicals Pvt. Ltd., Surat Textile Mills Limited, Garden Silk Mills Limited, Unique Colour Contractor, NPICSL (CETP), Ravi Engineering, Unique Enterprise, Adarsh Construction, UMA Engineering Works, General Engineering (Bharuch), Shree Technika (Jhagadia).
+- **Only 13 Machinery Items:** 3 Diesel Portable Compressors, 2 Electric Portable Compressors, 1 Screw Electrical Compressor, 7 Hoppers, 3 Electric Airless Painting Machines, 5 Airless Painting Machines, 1 Air Storage Tank (500 kg), 4 Blasting Nozzles (8mm), 3 Blasting Nozzles (6mm), 5 Air Pipes (30m), 3 Blasting Pipes (30m), 8 Airless Painting Guns, Mechanical Tools & Tackle.
+
 ## Tech Stack & Core Libraries
 - **Framework:** Next.js (App Router) + TypeScript + Tailwind CSS
 - **3D & WebGL:** `three`, `@types/three`, `@react-three/fiber`, `@react-three/drei`, `@react-three/postprocessing`
@@ -35,3 +45,6 @@
 
 ## Verification Loop
 - After creating or modifying 3D scenes, run the dev server (`npm run dev`), check the terminal and browser console for WebGL shader errors, hydration mismatches, or missing assets, and fix all warnings before finishing.
+
+## Technical Guardrails
+- Never render HTML tags (`<div>`, `<Html>`) inside R3F `<Canvas>`. Never run `npx playwright test` CLI commands (use `playwright` MCP with `waitUntil: 'domcontentloaded'`).

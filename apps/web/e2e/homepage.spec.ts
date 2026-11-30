@@ -61,11 +61,11 @@ test.describe('Homepage Visual & Console Audit', () => {
     // Verify key sections exist using getByText-like approach
     // Heading is "Industrial Painting, Sandblasting & Protective Coating Contractors"
     await expect(page.getByText(/Industrial Painting, Sandblasting/)).toBeVisible();
-    await expect(page.getByText('Core Industrial Coating')).toBeVisible();
+    await expect(page.getByText('Our Services')).toBeVisible();
 
-    // Check for 3D canvas (WebGL)
+    // Check for 1 3D canvas (Hero 3D)
     const canvases = await page.locator('canvas').count();
-    expect(canvases).toBeGreaterThan(0);
+    expect(canvases).toBe(1);
 
     // No CRITICAL WebGL/R3F errors (only performance warnings allowed)
     expect(hasCriticalWebGLErrors).toBe(false);
@@ -105,27 +105,25 @@ test.describe('Homepage Visual & Console Audit', () => {
     expect(canvasCount).toBeGreaterThan(0);
   });
 
-  test('CoatingLayers3D section renders correctly', async ({ page }) => {
+  test('Services section renders correctly', async ({ page }) => {
     await page.goto('http://localhost:3000', { waitUntil: 'domcontentloaded' });
 
-    // Wait for both canvases to be attached
-    await page.waitForSelector('canvas', { state: 'attached', timeout: 10000 });
+    // Wait for canvas to be attached
+    await page.waitForSelector('canvas', { state: 'attached' });
+    await page.waitForTimeout(1000);
+
+    // Scroll to Services section
+    await page.waitForSelector('text=Our Services');
+
+    // Verify services cards are present
+    await expect(page.getByText('Industrial Painting Services')).toBeVisible();
+    await expect(page.getByText('Sandblasting Services')).toBeVisible();
+    await expect(page.getByText('Project Work & Maintenance Work')).toBeVisible();
+    await expect(page.getByText('Residential Painting Work')).toBeVisible();
+
+    // Verify only 1 canvas (Hero 3D)
     const canvases = await page.locator('canvas').count();
-    expect(canvases).toBe(2);
-
-    // Wait for WebGL to initialize fully
-    await page.waitForTimeout(2000);
-
-    // Scroll to CoatingLayers3D section
-    await page.waitForSelector('text=3-Coat Industrial Corrosion Protection Architecture');
-
-    // Verify 3D canvas is present in the section
-    const layerSection = page.locator("text=3-Coat Industrial Corrosion Protection Architecture").first();
-    await expect(layerSection).toBeVisible();
-
-    // Verify canvases are still present after scroll
-    const finalCanvases = await page.locator('canvas').count();
-    expect(finalCanvases).toBeGreaterThanOrEqual(2);
+    expect(canvases).toBe(1);
 
     // No CRITICAL WebGL/R3F errors
     expect(hasCriticalWebGLErrors).toBe(false);

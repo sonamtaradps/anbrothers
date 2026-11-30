@@ -1312,3 +1312,438 @@ Visit https://react.dev/link/error-boundaries to learn more about error boundari
 [ 2773351ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
 [ 3074810ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
 [ 3074843ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4522687ms] [ERROR] ./apps/web/app/page.tsx:11:44
+Error: Module not found: Can't resolve '@/components/sections/AuthorityMetricsRail'
+   9 | ...o3D = dynamic(() => import("@/components/three/IndustrialSurfaceHero3D"), { ssr: false })
+  10 | ...namic(() => import("@/components/three/CoatingLayers3D"), { ssr: false })
+> 11 | ... = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: false })
+     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | ...namic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...mic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+  14 | ...er = dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+
+Import map: aliased to relative './src/components/sections/AuthorityMetricsRail' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4522687ms] [ERROR] ./apps/web/app/page.tsx:14:46
+Error: Module not found: Can't resolve '@/components/sections/BottomConversionBanner'
+  12 | ...ic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...(() => import("@/components/sections/ServicesCards"), { ssr: false })
+> 14 | ...= dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 | ...
+  16 | ...) {
+  17 | ...
+
+Import map: aliased to relative './src/components/sections/BottomConversionBanner' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4522688ms] [ERROR] ./apps/web/app/page.tsx:12:39
+Error: Module not found: Can't resolve '@/components/sections/ClientsShowcase'
+  10 | ...s3D = dynamic(() => import("@/components/three/CoatingLayers3D"), { ssr: false })
+  11 | ...ricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: f...
+> 12 | ...ase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  13 | ...s = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+  14 | ...sionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), { ss...
+  15 | ...
+
+Import map: aliased to relative './src/components/sections/ClientsShowcase' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4522688ms] [ERROR] ./apps/web/app/page.tsx:13:37
+Error: Module not found: Can't resolve '@/components/sections/ServicesCards'
+  11 | ...MetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr...
+  12 | ...owcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+> 13 | ...ards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 | ...versionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), {...
+  15 | ...
+  16 | ...function Page() {
+
+Import map: aliased to relative './src/components/sections/ServicesCards' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4522746ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4550164ms] [ERROR] ./apps/web/app/page.tsx:11:44
+Error: Module not found: Can't resolve '@/components/sections/AuthorityMetricsRail'
+   9 | ...o3D = dynamic(() => import("@/components/three/IndustrialSurfaceHero3D"), { ssr: false })
+  10 | ...namic(() => import("@/components/three/CoatingLayers3D"), { ssr: false })
+> 11 | ... = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: false })
+     |                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  12 | ...namic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...mic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+  14 | ...er = dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+
+Import map: aliased to relative './src/components/sections/AuthorityMetricsRail' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550164ms] [ERROR] ./apps/web/app/page.tsx:14:46
+Error: Module not found: Can't resolve '@/components/sections/BottomConversionBanner'
+  12 | ...ic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...(() => import("@/components/sections/ServicesCards"), { ssr: false })
+> 14 | ...= dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 | ...
+  16 | ...) {
+  17 | ...
+
+Import map: aliased to relative './src/components/sections/BottomConversionBanner' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550165ms] [ERROR] ./apps/web/app/page.tsx:12:39
+Error: Module not found: Can't resolve '@/components/sections/ClientsShowcase'
+  10 | ...s3D = dynamic(() => import("@/components/three/CoatingLayers3D"), { ssr: false })
+  11 | ...ricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: f...
+> 12 | ...ase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  13 | ...s = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+  14 | ...sionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), { ss...
+  15 | ...
+
+Import map: aliased to relative './src/components/sections/ClientsShowcase' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550165ms] [ERROR] ./apps/web/app/page.tsx:13:37
+Error: Module not found: Can't resolve '@/components/sections/ServicesCards'
+  11 | ...MetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr...
+  12 | ...owcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+> 13 | ...ards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 | ...versionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), {...
+  15 | ...
+  16 | ...function Page() {
+
+Import map: aliased to relative './src/components/sections/ServicesCards' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550243ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4550477ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4550493ms] [ERROR] ./apps/web/app/page.tsx:14:46
+Error: Module not found: Can't resolve '@/components/sections/BottomConversionBanner'
+  12 | ...ic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...(() => import("@/components/sections/ServicesCards"), { ssr: false })
+> 14 | ...= dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 | ...
+  16 | ...) {
+  17 | ...
+
+Import map: aliased to relative './src/components/sections/BottomConversionBanner' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550494ms] [ERROR] ./apps/web/app/page.tsx:12:39
+Error: Module not found: Can't resolve '@/components/sections/ClientsShowcase'
+  10 | ...s3D = dynamic(() => import("@/components/three/CoatingLayers3D"), { ssr: false })
+  11 | ...ricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: f...
+> 12 | ...ase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+     |                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  13 | ...s = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+  14 | ...sionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), { ss...
+  15 | ...
+
+Import map: aliased to relative './src/components/sections/ClientsShowcase' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4550494ms] [ERROR] ./apps/web/app/page.tsx:13:37
+Error: Module not found: Can't resolve '@/components/sections/ServicesCards'
+  11 | ...MetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr...
+  12 | ...owcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+> 13 | ...ards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 | ...versionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), {...
+  15 | ...
+  16 | ...function Page() {
+
+Import map: aliased to relative './src/components/sections/ServicesCards' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4574710ms] [ERROR] ./apps/web/app/page.tsx:14:46
+Error: Module not found: Can't resolve '@/components/sections/BottomConversionBanner'
+  12 | ...ic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...(() => import("@/components/sections/ServicesCards"), { ssr: false })
+> 14 | ...= dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 | ...
+  16 | ...) {
+  17 | ...
+
+Import map: aliased to relative './src/components/sections/BottomConversionBanner' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4574711ms] [ERROR] ./apps/web/app/page.tsx:13:37
+Error: Module not found: Can't resolve '@/components/sections/ServicesCards'
+  11 | ...MetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr...
+  12 | ...owcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+> 13 | ...ards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
+     |                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  14 | ...versionBanner = dynamic(() => import("@/components/sections/BottomConversionBanner"), {...
+  15 | ...
+  16 | ...function Page() {
+
+Import map: aliased to relative './src/components/sections/ServicesCards' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4574741ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4607893ms] [ERROR] ./apps/web/app/page.tsx:14:46
+Error: Module not found: Can't resolve '@/components/sections/BottomConversionBanner'
+  12 | ...ic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
+  13 | ...(() => import("@/components/sections/ServicesCards"), { ssr: false })
+> 14 | ...= dynamic(() => import("@/components/sections/BottomConversionBanner"), { ssr: false })
+     |                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  15 | ...
+  16 | ...) {
+  17 | ...
+
+Import map: aliased to relative './src/components/sections/BottomConversionBanner' inside of [project]/apps/web
+
+Import traces:
+  Client Component Browser:
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./apps/web/app/page.tsx [Client Component SSR]
+    ./apps/web/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4607908ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4653545ms] [ERROR] ./apps/web/src/components/sections/BottomConversionBanner.tsx:12:82
+Error: Expected '</', got 'numeric literal'
+  10 | ...
+  11 | ...bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-teal-600/5 via-t...
+> 12 | ...bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="ht...
+     |                                              ^^
+  13 | ...
+  14 | ... px-4 sm:px-6 lg:px-8 relative z-10">
+  15 | ...xl">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/sections/BottomConversionBanner.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4653591ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4754146ms] [ERROR] ./apps/web/src/components/sections/BottomConversionBanner.tsx:12:82
+Error: Expected '</', got 'numeric literal'
+  10 | ...
+  11 | ...bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-teal-600/5 via-t...
+> 12 | ...bg-[url('data:image/svg+xml,%3Csvg width="60" height="60" viewBox="0 0 60 60" xmlns="ht...
+     |                                              ^^
+  13 | ...
+  14 | ... px-4 sm:px-6 lg:px-8 relative z-10">
+  15 | ...xl">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/sections/BottomConversionBanner.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 4754222ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4839239ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4839325ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4839568ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4839569ms] [LOG] [Fast Refresh] done in 107ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4840407ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4841345ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4892410ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 4892437ms] [LOG] [Fast Refresh] done in 11ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5081335ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5082348ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5083356ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5084361ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5085387ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5090398ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5095428ms] [ERROR] WebSocket connection to 'ws://localhost:3000/_next/hmr?id=8S-HebyyeAGlBxzt3TJAT' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_client_1165-soo5tfpf._.js:16257
+[ 5100457ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5103177ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5103197ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5104282ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5104318ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 5104319ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5104351ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 5105043ms] NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:11820:128)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitDeletionEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7930:21)
+    at recursivelyTraverseMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8059:13)
+    at commitMutationEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8192:17)
+    at flushMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9673:21)
+    at commitRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9631:395)
+    at completeRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9596:13)
+    at completeRootWhenReady (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9074:9)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9046:25)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10148:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10064:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9118:86)
+    at ReactDOMHydrationRoot.unmount.ReactDOMRoot.unmount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:16660:13)
+    at Html.useLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_13wz8drp2nxtq._.js:2573:37)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:14674:25)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ta (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12047:107)
+    at wu (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12001:32)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12689:45)
+    at ln (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12641:46)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12704:41)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12779:25)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12868:64)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12799:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+[ 5105044ms] [WARNING] %s
+
+%s
+ An error occurred in the <div> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5105236ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5106247ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5195202ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5195214ms] [LOG] [Fast Refresh] done in 37ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5298955ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5298975ms] [LOG] [Fast Refresh] done in 23ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5317215ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 5317239ms] [LOG] [Fast Refresh] done in 18ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761

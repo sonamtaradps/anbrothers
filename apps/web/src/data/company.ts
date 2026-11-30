@@ -25,12 +25,11 @@ export const company = {
     "Palsana / Surat",
   ],
   contacts: {
-    primaryEmail: "info@anbrothers.in",
-    backupEmail: "anbrothers2021@gmail.com",
+    primaryEmail: "anbrothers2021@gmail.com",
+    backupEmail: "info@anbrothers.in",
     people: [
-      { name: "Aamir Shah", role: "Partner", phone: "+91 97250 13450" },
-      { name: "Nadeem Shah", role: "Partner", phone: "+91 82645 61382" },
-      { name: "Suraj Singh", role: "Site Coordinator", phone: "+91 70412 31617" },
+      { name: "Aamir Shah", role: "Partner", phone: "+91 9725013450" },
+      { name: "Nadeem Shah", role: "Partner", phone: "+91 8264561382" },
     ],
   },
   certifications: [
@@ -97,22 +96,22 @@ export const company = {
   ],
   services: [
     {
-      title: "Industrial Painting & Protective Coatings",
+      title: "Industrial Painting Services",
       slug: "industrial-painting",
       href: "/services/industrial-painting",
     },
     {
-      title: "Abrasive Sandblasting & Surface Prep",
+      title: "Sandblasting Services",
       slug: "sandblasting",
       href: "/services/sandblasting",
     },
     {
-      title: "Industrial Project Work & Annual Maintenance Contracts",
+      title: "Project Work & Maintenance Work",
       slug: "project-maintenance",
       href: "/services/project-maintenance",
     },
     {
-      title: "Selective Residential Painting",
+      title: "Residential Painting Work",
       slug: "residential-painting",
       href: "/services/residential-painting",
     },
