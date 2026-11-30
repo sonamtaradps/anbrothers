@@ -1,0 +1,168 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e5]:
+        - link "A.N. BROTHERS" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e12]:
+          - link "Services" [ref=e13] [cursor=pointer]:
+            - /url: /services
+          - link "Fleet & Machinery" [ref=e14] [cursor=pointer]:
+            - /url: /fleet
+          - link "Clients & Proof" [ref=e15] [cursor=pointer]:
+            - /url: /clients
+          - link "About" [ref=e16] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=e17] [cursor=pointer]:
+            - /url: /contact
+          - link "Request Site Quote" [ref=e18] [cursor=pointer]:
+            - /url: /quote
+    - main [ref=e19]:
+      - generic [ref=e20]:
+        - generic [ref=e23]:
+          - generic [ref=e24]: ISO Certified Contractor
+          - heading "Industrial Painting, Sandblasting & Protective Coating Contractors" [level=1] [ref=e28]
+          - paragraph [ref=e29]: Continuing 30+ years of family legacy in industrial excellence. Serving Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat Since 1995 — Specialized in Anti-Corrosive Epoxy/PU Coatings, SA 2.5 Abrasive Blasting & 24/7 Plant Maintenance.
+          - generic [ref=e30]:
+            - link "Explore Services" [ref=e31] [cursor=pointer]:
+              - /url: /services
+            - link "Download Company Profile" [ref=e32] [cursor=pointer]:
+              - /url: /AN-Brothers-Company-Profile.pdf
+        - generic [ref=e36]:
+          - generic [ref=e37]:
+            - generic [ref=e38]: 30+ Years
+            - generic [ref=e39]: Industrial Legacy (Since 1995)
+          - generic [ref=e40]:
+            - generic [ref=e41]: 15,00,000+
+            - generic [ref=e42]: Sq. Ft. Coated (Spectrum Verified)
+          - generic [ref=e43]:
+            - generic [ref=e44]: 3,000+ Tons
+            - generic [ref=e45]: Grit Blasting (NPICSL Verified)
+          - generic [ref=e46]:
+            - generic [ref=e47]: ISO Certified
+            - generic [ref=e48]: 9001 · 14001 · 45001 Standards
+        - generic [ref=e51]:
+          - heading "Some of Our Clients" [level=2] [ref=e52]
+          - paragraph [ref=e54]: TRUSTED ACROSS GUJARAT'S INDUSTRIAL CORRIDORS
+          - generic [ref=e55]:
+            - generic [ref=e56]:
+              - generic [ref=e57]: Spectrum
+              - generic [ref=e58]: Chemicals • Palsana, Surat
+            - generic [ref=e59]:
+              - generic [ref=e60]: Spectrum
+              - generic [ref=e61]: Chemicals • Palsana, Surat
+            - generic [ref=e62]:
+              - generic [ref=e63]: Garden
+              - generic [ref=e64]: Textiles • Surat
+            - generic [ref=e65]:
+              - generic [ref=e66]: Surat
+              - generic [ref=e67]: Textiles • Surat
+            - generic [ref=e68]:
+              - generic [ref=e69]: NPICSL
+              - generic [ref=e70]: Engineering • Jhagadia GIDC
+            - generic [ref=e71]:
+              - generic [ref=e72]: Shree
+              - generic [ref=e73]: Engineering • Jhagadia
+            - generic [ref=e74]:
+              - generic [ref=e75]: General
+              - generic [ref=e76]: Engineering • Bharuch
+            - generic [ref=e77]:
+              - generic [ref=e78]: Ravi
+              - generic [ref=e79]: Engineering
+            - generic [ref=e80]:
+              - generic [ref=e81]: UMA
+              - generic [ref=e82]: Engineering • Jhagadia GIDC
+            - generic [ref=e83]:
+              - generic [ref=e84]: Adarsh
+              - generic [ref=e85]: Construction • Surat
+            - generic [ref=e86]:
+              - generic [ref=e87]: Unique
+              - generic [ref=e88]: Enterprise
+            - generic [ref=e89]:
+              - generic [ref=e90]: Unique
+              - generic [ref=e91]: Industrial
+        - generic [ref=e93]:
+          - heading "Core Industrial Coating & Surface Preparation Services" [level=2] [ref=e94]
+          - paragraph [ref=e95]: End-to-end corrosion protection, abrasive blasting, and annual maintenance contracts engineered for chemical, dye, textile, and heavy engineering plants.
+          - generic [ref=e96]:
+            - link [ref=e97] [cursor=pointer]:
+              - /url: /services/industrial-painting
+              - heading "Industrial Painting" [level=3] [ref=e99]
+              - paragraph [ref=e102]: Protective coatings for machinery, structures, and facilities with certified ISO standards.
+            - link [ref=e103] [cursor=pointer]:
+              - /url: /services/sandblasting
+              - heading "Abrasive Sandblasting" [level=3] [ref=e105]
+              - paragraph [ref=e108]: Precision surface preparation for steel, concrete, and industrial components.
+            - link [ref=e109] [cursor=pointer]:
+              - /url: /services/project-maintenance
+              - heading "Project & Maintenance" [level=3] [ref=e111]
+              - paragraph [ref=e114]: Annual contracts and turnkey industrial projects with 24/7 support.
+        - heading "3-Coat Industrial Corrosion Protection Architecture" [level=2] [ref=e116]
+        - generic [ref=e118]:
+          - heading "Ready for Industrial Excellence?" [level=2] [ref=e119]
+          - paragraph [ref=e120]: Contact our team for immediate assistance with your painting, blasting, or maintenance needs.
+          - generic [ref=e121]:
+            - link "Call Partner" [ref=e122] [cursor=pointer]:
+              - /url: tel:+919725013450
+            - link "Appreciation Letters from Our Clients" [ref=e125] [cursor=pointer]:
+              - /url: /clients#appreciation-letters
+    - contentinfo [ref=e130]:
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - generic [ref=e134]: A.N. Brothers
+            - paragraph [ref=e138]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=e139]: Established 1995 • Unique Color Contractors
+          - generic [ref=e140]:
+            - heading "Services" [level=3] [ref=e141]
+            - list [ref=e142]:
+              - listitem [ref=e143]:
+                - link "Industrial Painting & Protective Coatings" [ref=e144] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=e145]:
+                - link "Abrasive Sandblasting & Surface Prep" [ref=e146] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=e147]:
+                - link "Industrial Project Work & Annual Maintenance Contracts" [ref=e148] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=e149]:
+                - link "Selective Residential Painting" [ref=e150] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=e151]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=e152]
+            - list [ref=e153]:
+              - listitem [ref=e154]:
+                - generic [ref=e155]: Bharuch
+              - listitem [ref=e156]:
+                - generic [ref=e157]: Ankleshwar GIDC
+              - listitem [ref=e158]:
+                - generic [ref=e159]: Dahej SEZ/PCPIR
+              - listitem [ref=e160]:
+                - generic [ref=e161]: Jhagadia GIDC
+              - listitem [ref=e162]:
+                - generic [ref=e163]: Panoli GIDC
+              - listitem [ref=e164]:
+                - generic [ref=e165]: Vilayat
+              - listitem [ref=e166]:
+                - generic [ref=e167]: Palsana / Surat
+          - generic [ref=e168]:
+            - heading "Statutory Compliance" [level=3] [ref=e169]
+            - generic [ref=e170]:
+              - generic [ref=e171]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=e174]: "PF: SRBRH2624519009"
+              - generic [ref=e177]: "ESIC: 38000550870000606"
+        - generic [ref=e180]:
+          - generic [ref=e181]:
+            - generic [ref=e182]: ISO 9001:2015
+            - generic [ref=e183]: ISO 14001:2015
+            - generic [ref=e184]: ISO 45001:2018
+          - paragraph [ref=e185]: © 2026 A.N. Brothers. All rights reserved.
+    - generic:
+      - generic:
+        - generic:
+          - link "WhatsApp" [ref=e187] [cursor=pointer]:
+            - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%20%2F%20sandblasting%20requirement.
+          - link "Call Now" [ref=e191] [cursor=pointer]:
+            - /url: tel:+919725013450
+  - button "Open Next.js Dev Tools" [ref=e199] [cursor=pointer]

@@ -1,29 +1,38 @@
-import { Geist, Geist_Mono } from "next/font/google"
-
+import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google"
 import "@workspace/ui/globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@workspace/ui/lib/utils";
+import { cn } from "@workspace/ui/lib/utils"
+import Navbar from "@/components/layout/Navbar"
+import Footer from "@/components/layout/Footer"
+import MobileActionBar from "@/components/layout/MobileActionBar"
+import QuickActionBar from "@/components/layout/QuickActionBar"
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'})
+const fontDisplay = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' })
+const fontSans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-sans' })
+const fontMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 
-const fontMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-})
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode
-}>) {
+export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html
       lang="en"
       suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", geist.variable)}
+      className={cn(
+        "antialiased",
+        fontDisplay.variable,
+        fontSans.variable,
+        fontMono.variable,
+        "font-sans"
+      )}
     >
-      <body>
-        <ThemeProvider>{children}</ThemeProvider>
+      <body className="min-h-screen bg-background text-foreground overflow-x-clip">
+        <div className="relative flex min-h-screen flex-col w-full">
+          <Navbar />
+          <main className="flex-1">
+            {children}
+          </main>
+          <Footer />
+          <MobileActionBar />
+          <QuickActionBar />
+        </div>
       </body>
     </html>
   )

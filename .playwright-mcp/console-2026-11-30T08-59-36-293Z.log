@@ -1,0 +1,1314 @@
+[     185ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     210ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     473ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     525ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[     527ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     868ms] NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:11820:128)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitDeletionEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7930:21)
+    at recursivelyTraverseMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8059:13)
+    at commitMutationEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8192:17)
+    at flushMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9673:21)
+    at commitRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9631:395)
+    at completeRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9596:13)
+    at completeRootWhenReady (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9074:9)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9046:25)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10148:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10064:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9118:86)
+    at ReactDOMHydrationRoot.unmount.ReactDOMRoot.unmount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:16660:13)
+    at Html.useLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_1sj_hzgzsyf46._.js:2422:37)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:14674:25)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:8857:70)
+    at Ta (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12047:107)
+    at wu (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12001:32)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12689:45)
+    at ln (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12641:46)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12689:59)
+    at ln (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12641:46)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12704:41)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12779:25)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12868:64)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12799:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:12881:25)
+[     869ms] [WARNING] %s
+
+%s
+ An error occurred in the <div> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     872ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1174013ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1174095ms] [LOG] [Fast Refresh] done in 36ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1201841ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1201871ms] [LOG] [Fast Refresh] done in 9ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1202091ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1202122ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1232936ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1232979ms] [LOG] [Fast Refresh] done in 38ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1233065ms] [LOG] [Fast Refresh] done in 38ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1258175ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1258211ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1258280ms] [LOG] [Fast Refresh] done in 35ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1282010ms] [LOG] [Fast Refresh] done in 23835ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1282077ms] [LOG] [Fast Refresh] done in 23835ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1474546ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1474590ms] [LOG] [Fast Refresh] done in 67ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1475060ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1475169ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1475190ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_1bt8j3jphsbta._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1475307ms] [LOG] [Fast Refresh] done in 67ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1476106ms] [LOG] [Fast Refresh] done in 67ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1558552ms] [ERROR] ./apps/web/src/components/three/CoatingLayers3D.tsx:433:74
+Error: Expected '</', got 'numeric literal'
+  431 | ..."col-span-2">
+  432 | ...="text-slate-500">Salt Tolerance</dt>
+> 433 | ...="font-mono font-medium text-slate-900">< 20 mg/m² (ISO 8502)</dd>
+      |                                              ^^
+  434 | ...
+  435 | ...
+  436 | ...
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/CoatingLayers3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 1558609ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1559295ms] [ERROR] ./apps/web/src/components/three/CoatingLayers3D.tsx:433:74
+Error: Expected '</', got 'numeric literal'
+  431 | ..."col-span-2">
+  432 | ...="text-slate-500">Salt Tolerance</dt>
+> 433 | ...="font-mono font-medium text-slate-900">< 20 mg/m² (ISO 8502)</dd>
+      |                                              ^^
+  434 | ...
+  435 | ...
+  436 | ...
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/CoatingLayers3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 1646662ms] [ERROR] ./apps/web/src/components/three/CoatingLayers3D.tsx:433:74
+Error: Expected '</', got 'numeric literal'
+  431 | ..."col-span-2">
+  432 | ...="text-slate-500">Salt Tolerance</dt>
+> 433 | ...="font-mono font-medium text-slate-900">< 20 mg/m² (ISO 8502)</dd>
+      |                                              ^^
+  434 | ...
+  435 | ...
+  436 | ...
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/CoatingLayers3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 1646722ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1783313ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1783338ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1783432ms] [LOG] [Fast Refresh] done in 131ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1783596ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1783620ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1784716ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1784781ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1784782ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1784831ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 1784852ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1866175ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1866179ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1866233ms] [LOG] [Fast Refresh] done in 11ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1866312ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1866332ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1867422ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1867473ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1867476ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1867536ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 1867556ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1925578ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1925582ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1925642ms] [LOG] [Fast Refresh] done in 10ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1925733ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1925761ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1925913ms] ReferenceError: useState is not defined
+    at IndustrialSurfaceHero3D (http://localhost:3000/_next/static/chunks/apps_web_src_components_three_IndustrialSurfaceHero3D_tsx_0or0kz5sz2atf._.js:376:39)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15013:24)
+    at renderWithHooks (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:4451:24)
+    at updateFunctionComponent (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:5923:21)
+    at beginWork (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:6524:540)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at performUnitOfWork (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9440:97)
+    at workLoopSync (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9334:40)
+    at renderRootSync (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9318:13)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8984:47)
+    at performWorkOnRootViaSchedulerTask (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10140:9)
+    at MessagePort.performWorkUntilDeadline (http://localhost:3000/_next/static/chunks/node_modules_next_dist_compiled_1amofcmz--cdp._.js:2647:64)
+[ 1935524ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1935527ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1935590ms] [LOG] [Fast Refresh] done in 7ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1935737ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1935766ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1936871ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1936950ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1936950ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1937020ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 1937047ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1965428ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1965433ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1965566ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1965588ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1966681ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1966734ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 1966735ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 1966793ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 1966814ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+[ 2318830ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2318838ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2318947ms] [LOG] [Fast Refresh] done in 14ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2319097ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2319125ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2320218ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2320271ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2320273ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2320357ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 2320384ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 2323313ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2323391ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2382883ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2383098ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2383541ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2383608ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2383832ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2384063ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2384597ms] [ERROR] ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx:304:7
+Error: Expected ',', got '{'
+  302 |       </div>
+  303 |
+> 304 |       {/* Zone indicators - DOM, outside canvas */}
+      |       ^
+  305 |       <div className="pointer-events-none absolute top-6 right-6 z-10">
+  306 |         <div className="flex flex-col gap-2 items-end" id="zone-indicators">
+  307 |           <div className="flex items-center gap-2 text-right">
+
+Parsing ecmascript source code failed
+
+Import trace:
+  Client Component Browser:
+    ./apps/web/src/components/three/IndustrialSurfaceHero3D.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Client Component Browser]
+    ./apps/web/app/page.tsx [Server Component] @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2391142ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2391146ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2391161ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2391248ms] [LOG] [Fast Refresh] done in 33ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2391380ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2391405ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2392496ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2392546ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2392549ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2392634ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 2392651ms] Error: R3F: Div is not part of the THREE namespace! Did you forget to extend? See: https://docs.pmnd.rs/react-three-fiber/api/objects#using-3rd-party-objects-declaratively
+    at validateInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15733:48)
+    at createInstance (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:15743:5)
+    at _p (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:11820:37)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ed (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13822:50)
+    at rg (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13774:150)
+    at ng (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13691:36)
+    at Qp (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13682:21)
+    at Zm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13454:75)
+    at _c (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9271:35)
+    at Ur (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:9215:165)
+    at Object.Cd [as flushSyncWork] (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:13547:51)
+    at commit (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16451:28)
+    at Object.render (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:16453:13)
+    at CanvasImpl.useIsomorphicLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:17070:34)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:15063:22)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitHookEffectListMount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7113:167)
+    at commitHookLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7101:60)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7713:30)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7810:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7716:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7797:552)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7786:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7712:17)
+    at recursivelyTraverseLayoutEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8400:105)
+    at commitLayoutEffectOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7752:17)
+[ 2524787ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2524793ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2524862ms] [LOG] [Fast Refresh] done in 40ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2524934ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2524955ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2526048ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2526082ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2526084ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2526116ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[ 2526421ms] NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:11820:128)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitDeletionEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7930:21)
+    at recursivelyTraverseMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8059:13)
+    at commitMutationEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8192:17)
+    at flushMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9673:21)
+    at commitRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9631:395)
+    at completeRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9596:13)
+    at completeRootWhenReady (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9074:9)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9046:25)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10148:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10064:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9118:86)
+    at ReactDOMHydrationRoot.unmount.ReactDOMRoot.unmount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:16660:13)
+    at Html.useLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_13wz8drp2nxtq._.js:2573:37)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:14674:25)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ta (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12047:107)
+    at wu (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12001:32)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12689:45)
+    at ln (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12641:46)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12704:41)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12779:25)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12868:64)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12799:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+[ 2526422ms] [WARNING] %s
+
+%s
+ An error occurred in the <div> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2526996ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2527234ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2616117ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2616335ms] [LOG] [Fast Refresh] done in 231ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2616335ms] [LOG] [Fast Refresh] done in 231ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2616384ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2616466ms] [LOG] [Fast Refresh] done in 231ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2617316ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2677601ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2677626ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2721680ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2761476ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2761539ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2761586ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2761679ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2762813ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2763095ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2763581ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2764828ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2764903ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2765105ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2765699ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2765964ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2766485ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2768147ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2768632ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2772435ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 2773351ms] [LOG] [Fast Refresh] done in 19ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 3074810ms] [LOG] [Fast Refresh] rebuilding @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[ 3074843ms] [LOG] [Fast Refresh] done in 134ms @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
