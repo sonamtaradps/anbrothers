@@ -30,33 +30,36 @@ export default function Page() {
                 ISO 9001 · 14001 · 45001 Certified Contractor
               </div>
 
-              <h1 className="mb-6 font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold leading-[1.1] text-slate-900 tracking-tight">
+              <h1 className="mb-6 font-display text-3xl sm:text-4xl lg:text-[42px] font-bold leading-[1.15] text-slate-900 tracking-tight">
                 Industrial Painting, Sandblasting & Protective Coating Contractors
               </h1>
 
               <p className="mb-8 max-w-xl text-lg text-slate-600 leading-relaxed">
                 {company.legacy.statement} Serving Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat Since 1995 — Specialized in Anti-Corrosive Epoxy/PU Coatings, Abrasive Sandblasting & 24/7 Plant Maintenance.
               </p>
-              <div className="flex flex-col gap-3 sm:flex-row">
+              <div className="flex flex-col sm:flex-row items-center gap-3">
                 <Link
                   href="/services"
-                  className="rounded-full bg-teal-600 px-8 py-3 text-sm font-medium text-white shadow-lg transition-all hover:bg-teal-700 hover:shadow-xl w-full sm:w-auto"
+                  className="inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold whitespace-nowrap text-white bg-teal-600 shadow-lg transition-all hover:bg-teal-700 hover:shadow-xl"
                 >
                   Explore Services
                 </Link>
                 <Link
                   href="/AN-Brothers-Company-Profile.pdf"
                   download="AN-Brothers-Company-Profile.pdf"
-                  className="rounded-full bg-teal-600 px-8 py-3 text-sm font-medium text-white shadow-lg transition-all hover:bg-teal-700 hover:shadow-xl w-full sm:w-auto"
+                  className="inline-flex items-center gap-2 rounded-xl px-6 py-3.5 text-sm font-semibold whitespace-nowrap text-teal-600 bg-white shadow-lg ring-1 ring-slate-200 transition-all hover:bg-slate-50"
                 >
-                  <Download className="h-4 w-4 mr-2 inline-block" />Download Company Profile
+                  <Download className="h-4 w-4" />
+                  Download Company Profile
                 </Link>
               </div>
             </div>
 
             {/* RIGHT: Scroll-Driven 3D Hero (Axle Journey style) */}
-            <div className="w-full max-w-full min-w-0 lg:sticky lg:top-20">
-              <IndustrialSurfaceHero3D />
+            <div className="w-full max-w-full min-w-0 lg:sticky lg:top-20 flex justify-center">
+              <div className="w-full max-w-[560px]">
+                <IndustrialSurfaceHero3D />
+              </div>
             </div>
           </div>
         </div>

@@ -1,0 +1,141 @@
+- generic [active] [ref=f2e1]:
+  - generic [ref=f2e2]:
+    - banner [ref=f2e3]:
+      - generic [ref=f2e4]:
+        - generic [ref=f2e5]:
+          - link "ANB A.N. BROTHERS" [ref=f2e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f2e7]: ANB
+            - generic [ref=f2e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f2e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f2e12]:
+      - generic [ref=f2e13]:
+        - generic [ref=f2e15]:
+          - generic [ref=f2e16]: Contact Information
+          - heading "Contact Us" [level=1] [ref=f2e19]
+          - paragraph [ref=f2e20]: Get in touch for site inspection, project consultation, or general inquiries
+        - generic [ref=f2e24]:
+          - generic [ref=f2e31]:
+            - heading "Office Address" [level=3] [ref=f2e32]
+            - paragraph [ref=f2e33]: A-5, Patel Super MarketStation Road, Bharuch - 392012Gujarat, India
+          - generic [ref=f2e39]:
+            - heading "Phone Numbers" [level=3] [ref=f2e40]
+            - generic [ref=f2e41]:
+              - link "+91 9725013450" [ref=f2e43] [cursor=pointer]:
+                - /url: tel:+919725013450
+              - link "+91 8264561382" [ref=f2e45] [cursor=pointer]:
+                - /url: tel:+918264561382
+          - generic [ref=f2e52]:
+            - heading "Email" [level=3] [ref=f2e53]
+            - link "anbrothers2021@gmail.com" [ref=f2e54] [cursor=pointer]:
+              - /url: mailto:anbrothers2021@gmail.com
+        - generic [ref=f2e57]:
+          - link "Chat on WhatsApp" [ref=f2e58] [cursor=pointer]:
+            - /url: https://wa.me/919725013450
+          - paragraph [ref=f2e61]: Available for immediate consultation and project inquiries
+        - generic [ref=f2e66]:
+          - heading "Request a Site Visit" [level=2] [ref=f2e67]
+          - paragraph [ref=f2e68]: Schedule a free consultation and site inspection for your industrial painting or sandblasting project.
+          - generic [ref=f2e69]:
+            - generic [ref=f2e70]:
+              - generic [ref=f2e71]:
+                - generic [ref=f2e72]: Full Name
+                - textbox "Your full name" [ref=f2e77]
+              - generic [ref=f2e78]:
+                - generic [ref=f2e79]: Phone Number
+                - textbox "+91 XXXXXXXXXX" [ref=f2e83]
+              - generic [ref=f2e84]:
+                - generic [ref=f2e85]: Email Address
+                - textbox "your@email.com" [ref=f2e90]
+              - generic [ref=f2e91]:
+                - generic [ref=f2e92]: Preferred Visit Date
+                - textbox [ref=f2e96]
+            - generic [ref=f2e97]:
+              - generic [ref=f2e98]: Subject
+              - combobox [ref=f2e103]:
+                - option "Select a service" [selected]
+                - option "Industrial Painting"
+                - option "Sandblasting"
+                - option "Project Work & Maintenance"
+                - option "Residential Painting"
+                - option "General Inquiry"
+            - generic [ref=f2e106]:
+              - generic [ref=f2e107]: Message
+              - textbox "Please describe your project requirements..." [ref=f2e111]
+            - button "Send Site Visit Request" [ref=f2e113]
+    - contentinfo [ref=f2e117]:
+      - generic [ref=f2e118]:
+        - generic [ref=f2e119]:
+          - generic [ref=f2e120]:
+            - generic [ref=f2e121]:
+              - generic [ref=f2e122]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f2e124]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f2e125]: Established 1995 • Unique Color Contractors
+          - generic [ref=f2e126]:
+            - heading "Services" [level=3] [ref=f2e127]
+            - list [ref=f2e128]:
+              - listitem [ref=f2e129]:
+                - link "Industrial Painting Services" [ref=f2e130] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f2e131]:
+                - link "Sandblasting Services" [ref=f2e132] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f2e133]:
+                - link "Project Work & Maintenance Work" [ref=f2e134] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f2e135]:
+                - link "Residential Painting Work" [ref=f2e136] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f2e137]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f2e138]
+            - list [ref=f2e139]:
+              - listitem [ref=f2e140]:
+                - generic [ref=f2e141]: Bharuch
+              - listitem [ref=f2e142]:
+                - generic [ref=f2e143]: Ankleshwar GIDC
+              - listitem [ref=f2e144]:
+                - generic [ref=f2e145]: Dahej SEZ/PCPIR
+              - listitem [ref=f2e146]:
+                - generic [ref=f2e147]: Jhagadia GIDC
+              - listitem [ref=f2e148]:
+                - generic [ref=f2e149]: Panoli GIDC
+              - listitem [ref=f2e150]:
+                - generic [ref=f2e151]: Vilayat
+              - listitem [ref=f2e152]:
+                - generic [ref=f2e153]: Palsana / Surat
+          - generic [ref=f2e154]:
+            - heading "Statutory Compliance" [level=3] [ref=f2e155]
+            - generic [ref=f2e156]:
+              - generic [ref=f2e157]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f2e160]: "PF: SRBRH2624519009"
+              - generic [ref=f2e163]: "ESIC: 38000550870000606"
+        - generic [ref=f2e167]:
+          - generic [ref=f2e168]:
+            - generic [ref=f2e169]: ISO 9001:2015
+            - generic [ref=f2e170]: ISO 14001:2015
+            - generic [ref=f2e171]: ISO 45001:2018
+          - paragraph [ref=f2e172]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f2e175]:
+      - link [ref=f2e176] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f2e177]
+      - link [ref=f2e180] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f2e181]
+  - button "Open Next.js Dev Tools" [ref=f2e189] [cursor=pointer]

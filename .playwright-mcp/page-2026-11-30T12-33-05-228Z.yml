@@ -1,0 +1,90 @@
+- generic [active] [ref=f3e1]:
+  - generic [ref=f3e2]:
+    - banner [ref=f3e3]:
+      - generic [ref=f3e4]:
+        - generic [ref=f3e5]:
+          - link "ANB A.N. BROTHERS" [ref=f3e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f3e7]: ANB
+            - generic [ref=f3e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f3e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f3e12]:
+      - generic [ref=f3e14]:
+        - heading "404" [level=1] [ref=f3e15]
+        - heading "This page could not be found." [level=2] [ref=f3e17]
+    - contentinfo [ref=f3e18]:
+      - generic [ref=f3e19]:
+        - generic [ref=f3e20]:
+          - generic [ref=f3e21]:
+            - generic [ref=f3e22]:
+              - generic [ref=f3e23]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f3e25]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f3e26]: Established 1995 • Unique Color Contractors
+          - generic [ref=f3e27]:
+            - heading "Services" [level=3] [ref=f3e28]
+            - list [ref=f3e29]:
+              - listitem [ref=f3e30]:
+                - link "Industrial Painting Services" [ref=f3e31] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f3e32]:
+                - link "Sandblasting Services" [ref=f3e33] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f3e34]:
+                - link "Project Work & Maintenance Work" [ref=f3e35] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f3e36]:
+                - link "Residential Painting Work" [ref=f3e37] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f3e38]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f3e39]
+            - list [ref=f3e40]:
+              - listitem [ref=f3e41]:
+                - generic [ref=f3e42]: Bharuch
+              - listitem [ref=f3e43]:
+                - generic [ref=f3e44]: Ankleshwar GIDC
+              - listitem [ref=f3e45]:
+                - generic [ref=f3e46]: Dahej SEZ/PCPIR
+              - listitem [ref=f3e47]:
+                - generic [ref=f3e48]: Jhagadia GIDC
+              - listitem [ref=f3e49]:
+                - generic [ref=f3e50]: Panoli GIDC
+              - listitem [ref=f3e51]:
+                - generic [ref=f3e52]: Vilayat
+              - listitem [ref=f3e53]:
+                - generic [ref=f3e54]: Palsana / Surat
+          - generic [ref=f3e55]:
+            - heading "Statutory Compliance" [level=3] [ref=f3e56]
+            - generic [ref=f3e57]:
+              - generic [ref=f3e58]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f3e61]: "PF: SRBRH2624519009"
+              - generic [ref=f3e64]: "ESIC: 38000550870000606"
+        - generic [ref=f3e68]:
+          - generic [ref=f3e69]:
+            - generic [ref=f3e70]: ISO 9001:2015
+            - generic [ref=f3e71]: ISO 14001:2015
+            - generic [ref=f3e72]: ISO 45001:2018
+          - paragraph [ref=f3e73]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f3e76]:
+      - link [ref=f3e77] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f3e78]
+      - link [ref=f3e81] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f3e82]
+  - button "Open Next.js Dev Tools" [ref=f3e90] [cursor=pointer]

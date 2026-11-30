@@ -1,0 +1,144 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e2]:
+    - banner [ref=f8e3]:
+      - generic [ref=f8e4]:
+        - generic [ref=f8e5]:
+          - link "ANB A.N. BROTHERS" [ref=f8e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f8e7]: ANB
+            - generic [ref=f8e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f8e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f8e12]:
+      - generic [ref=f8e13]:
+        - generic [ref=f8e15]:
+          - generic [ref=f8e16]: Owned Equipment Fleet
+          - heading "Owned Tools & Machinery Fleet" [level=1] [ref=f8e20]
+          - paragraph [ref=f8e21]: Precision equipment maintained in-house for consistent quality and turnaround
+        - generic [ref=f8e25]:
+          - generic [ref=f8e26]:
+            - heading "46" [level=3] [ref=f8e27]
+            - paragraph [ref=f8e28]: Total Equipment Units
+          - generic [ref=f8e29]:
+            - heading "5" [level=3] [ref=f8e30]
+            - paragraph [ref=f8e31]: Equipment Categories
+          - generic [ref=f8e32]:
+            - heading "13" [level=3] [ref=f8e33]
+            - paragraph [ref=f8e34]: Individual Equipment Types
+        - generic [ref=f8e37]:
+          - heading "Owned Machinery & Equipment" [level=2] [ref=f8e38]
+          - generic [ref=f8e39]:
+            - generic [ref=f8e40]:
+              - generic [ref=f8e41]: Diesel Portable Compressors
+              - generic [ref=f8e47]: 3 Nos
+            - generic [ref=f8e48]:
+              - generic [ref=f8e49]: Electric Portable Compressors
+              - generic [ref=f8e55]: 2 Nos
+            - generic [ref=f8e56]:
+              - generic [ref=f8e57]: Screw Electrical Compressor
+              - generic [ref=f8e63]: 1 Nos
+            - generic [ref=f8e64]:
+              - generic [ref=f8e65]: Blasting Hoppers
+              - generic [ref=f8e71]: 7 Nos
+            - generic [ref=f8e72]:
+              - generic [ref=f8e73]: Electric Airless Painting Machines
+              - generic [ref=f8e80]: 3 Nos
+            - generic [ref=f8e81]:
+              - generic [ref=f8e82]: Airless Painting Machines
+              - generic [ref=f8e89]: 5 Nos
+            - generic [ref=f8e90]:
+              - generic [ref=f8e91]: Air Storage Tank (500 kg)
+              - generic [ref=f8e98]: 1 Nos
+            - generic [ref=f8e99]:
+              - generic [ref=f8e100]: Blasting Nozzles (8mm)
+              - generic [ref=f8e106]: 4 Nos
+            - generic [ref=f8e107]:
+              - generic [ref=f8e108]: Blasting Nozzles (6mm)
+              - generic [ref=f8e114]: 3 Nos
+            - generic [ref=f8e115]:
+              - generic [ref=f8e116]: Air Pipes (30 Metre)
+              - generic [ref=f8e120]: 5 Nos
+            - generic [ref=f8e121]:
+              - generic [ref=f8e122]: Blasting Pipes (30 Metre)
+              - generic [ref=f8e126]: 3 Nos
+            - generic [ref=f8e127]:
+              - generic [ref=f8e128]: Airless Spray Guns
+              - generic [ref=f8e134]: 8 Nos
+            - generic [ref=f8e135]:
+              - generic [ref=f8e136]: Mechanical Tools & Tackle
+              - generic [ref=f8e142]: 1 Nos
+    - contentinfo [ref=f8e143]:
+      - generic [ref=f8e144]:
+        - generic [ref=f8e145]:
+          - generic [ref=f8e146]:
+            - generic [ref=f8e147]:
+              - generic [ref=f8e148]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f8e150]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f8e151]: Established 1995 • Unique Color Contractors
+          - generic [ref=f8e152]:
+            - heading "Services" [level=3] [ref=f8e153]
+            - list [ref=f8e154]:
+              - listitem [ref=f8e155]:
+                - link "Industrial Painting Services" [ref=f8e156] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f8e157]:
+                - link "Sandblasting Services" [ref=f8e158] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f8e159]:
+                - link "Project Work & Maintenance Work" [ref=f8e160] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f8e161]:
+                - link "Residential Painting Work" [ref=f8e162] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f8e163]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f8e164]
+            - list [ref=f8e165]:
+              - listitem [ref=f8e166]:
+                - generic [ref=f8e167]: Bharuch
+              - listitem [ref=f8e168]:
+                - generic [ref=f8e169]: Ankleshwar GIDC
+              - listitem [ref=f8e170]:
+                - generic [ref=f8e171]: Dahej SEZ/PCPIR
+              - listitem [ref=f8e172]:
+                - generic [ref=f8e173]: Jhagadia GIDC
+              - listitem [ref=f8e174]:
+                - generic [ref=f8e175]: Panoli GIDC
+              - listitem [ref=f8e176]:
+                - generic [ref=f8e177]: Vilayat
+              - listitem [ref=f8e178]:
+                - generic [ref=f8e179]: Palsana / Surat
+          - generic [ref=f8e180]:
+            - heading "Statutory Compliance" [level=3] [ref=f8e181]
+            - generic [ref=f8e182]:
+              - generic [ref=f8e183]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f8e186]: "PF: SRBRH2624519009"
+              - generic [ref=f8e189]: "ESIC: 38000550870000606"
+        - generic [ref=f8e193]:
+          - generic [ref=f8e194]:
+            - generic [ref=f8e195]: ISO 9001:2015
+            - generic [ref=f8e196]: ISO 14001:2015
+            - generic [ref=f8e197]: ISO 45001:2018
+          - paragraph [ref=f8e198]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f8e201]:
+      - link [ref=f8e202] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f8e203]
+      - link [ref=f8e206] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f8e207]
+  - button "Open Next.js Dev Tools" [ref=f8e215] [cursor=pointer]

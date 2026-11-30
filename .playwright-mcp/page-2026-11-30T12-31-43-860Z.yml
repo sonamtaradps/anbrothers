@@ -1,0 +1,168 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e4]:
+        - generic [ref=f1e5]:
+          - link "ANB A.N. BROTHERS" [ref=f1e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f1e7]: ANB
+            - generic [ref=f1e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f1e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f1e12]:
+      - generic [ref=f1e13]:
+        - generic [ref=f1e15]:
+          - generic [ref=f1e16]: Company Heritage Since 1995
+          - heading "About A.N. Brothers" [level=1] [ref=f1e20]
+          - paragraph [ref=f1e21]: Continuing 30+ years of family legacy in industrial excellence
+        - generic [ref=f1e25]:
+          - generic [ref=f1e26]:
+            - heading "Our Heritage" [level=2] [ref=f1e27]
+            - paragraph [ref=f1e28]:
+              - text: Established in 2021,
+              - strong [ref=f1e29]: A.N. Brothers
+              - text: carries forward 30+ years of legacy from our founding firm
+              - strong [ref=f1e30]: Unique Color Contractors
+              - text: (established 1995).
+            - paragraph [ref=f1e31]: Our commitment to precision engineering and safety excellence has grown from a single workshop to serving multiple industrial corridors across Gujarat. Recognized by industry leaders like Spectrum Dyes & Chemicals and NPICSL.
+            - generic [ref=f1e32]: "Established: 2021 | Legacy: Since 1995"
+          - generic [ref=f1e37]:
+            - generic [ref=f1e38]:
+              - generic [ref=f1e39]: Founded As
+              - generic [ref=f1e40]: Unique Color Contractors (1995)
+            - generic [ref=f1e41]:
+              - generic [ref=f1e42]: Rebranded
+              - generic [ref=f1e43]: A.N. Brothers (2021)
+            - generic [ref=f1e44]:
+              - generic [ref=f1e45]: Experience
+              - generic [ref=f1e46]: 30+ Years
+        - generic [ref=f1e49]:
+          - heading "Leadership Team" [level=2] [ref=f1e50]
+          - generic [ref=f1e51]:
+            - generic [ref=f1e61]:
+              - heading "Aamir Shah" [level=3] [ref=f1e62]
+              - paragraph [ref=f1e63]: Partner
+              - paragraph [ref=f1e64]: Leadership & Strategic Partnerships
+            - generic [ref=f1e74]:
+              - heading "Nadeem Shah" [level=3] [ref=f1e75]
+              - paragraph [ref=f1e76]: Partner
+              - paragraph [ref=f1e77]: Operations & Client Relations
+            - generic [ref=f1e87]:
+              - heading "Neyaz Ahmed Shah" [level=3] [ref=f1e88]
+              - paragraph [ref=f1e89]: Manager
+              - paragraph [ref=f1e90]: Project Management & Coordination
+            - generic [ref=f1e100]:
+              - heading "Suraj Singh" [level=3] [ref=f1e101]
+              - paragraph [ref=f1e102]: Site Coordinator
+              - paragraph [ref=f1e103]: Site Operations & Coordination
+        - generic [ref=f1e106]:
+          - heading "Service Corridors" [level=2] [ref=f1e107]
+          - generic [ref=f1e108]:
+            - generic [ref=f1e109]: Bharuch
+            - generic [ref=f1e115]: Ankleshwar GIDC
+            - generic [ref=f1e121]: Dahej SEZ/PCPIR
+            - generic [ref=f1e127]: Jhagadia GIDC
+            - generic [ref=f1e133]: Panoli GIDC
+            - generic [ref=f1e139]: Vilayat
+            - generic [ref=f1e145]: Palsana / Surat
+        - generic [ref=f1e153]:
+          - heading "Triple ISO & Statutory Registrations" [level=2] [ref=f1e154]
+          - generic [ref=f1e155]:
+            - generic [ref=f1e156]:
+              - generic [ref=f1e161]:
+                - generic [ref=f1e162]: ISO 9001:2015
+                - generic [ref=f1e163]: Quality Management System
+              - generic [ref=f1e169]:
+                - generic [ref=f1e170]: ISO 14001:2015
+                - generic [ref=f1e171]: Environmental Management System
+              - generic [ref=f1e176]:
+                - generic [ref=f1e177]: ISO 45001:2018
+                - generic [ref=f1e178]: Occupational Health & Safety
+            - generic [ref=f1e179]:
+              - generic [ref=f1e180]:
+                - generic [ref=f1e181]: PAN
+                - generic [ref=f1e182]: ABVFA4166B
+              - generic [ref=f1e183]:
+                - generic [ref=f1e184]: GSTIN
+                - generic [ref=f1e185]: 24ABVFA4166B1ZI
+              - generic [ref=f1e186]:
+                - generic [ref=f1e187]: ESIC
+                - generic [ref=f1e188]: "38000550870000606"
+              - generic [ref=f1e189]:
+                - generic [ref=f1e190]: PF
+                - generic [ref=f1e191]: SRBRH2624519009
+    - contentinfo [ref=f1e192]:
+      - generic [ref=f1e193]:
+        - generic [ref=f1e194]:
+          - generic [ref=f1e195]:
+            - generic [ref=f1e196]:
+              - generic [ref=f1e197]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f1e199]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f1e200]: Established 1995 • Unique Color Contractors
+          - generic [ref=f1e201]:
+            - heading "Services" [level=3] [ref=f1e202]
+            - list [ref=f1e203]:
+              - listitem [ref=f1e204]:
+                - link "Industrial Painting Services" [ref=f1e205] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f1e206]:
+                - link "Sandblasting Services" [ref=f1e207] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f1e208]:
+                - link "Project Work & Maintenance Work" [ref=f1e209] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f1e210]:
+                - link "Residential Painting Work" [ref=f1e211] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f1e212]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f1e213]
+            - list [ref=f1e214]:
+              - listitem [ref=f1e215]:
+                - generic [ref=f1e216]: Bharuch
+              - listitem [ref=f1e217]:
+                - generic [ref=f1e218]: Ankleshwar GIDC
+              - listitem [ref=f1e219]:
+                - generic [ref=f1e220]: Dahej SEZ/PCPIR
+              - listitem [ref=f1e221]:
+                - generic [ref=f1e222]: Jhagadia GIDC
+              - listitem [ref=f1e223]:
+                - generic [ref=f1e224]: Panoli GIDC
+              - listitem [ref=f1e225]:
+                - generic [ref=f1e226]: Vilayat
+              - listitem [ref=f1e227]:
+                - generic [ref=f1e228]: Palsana / Surat
+          - generic [ref=f1e229]:
+            - heading "Statutory Compliance" [level=3] [ref=f1e230]
+            - generic [ref=f1e231]:
+              - generic [ref=f1e232]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f1e235]: "PF: SRBRH2624519009"
+              - generic [ref=f1e238]: "ESIC: 38000550870000606"
+        - generic [ref=f1e242]:
+          - generic [ref=f1e243]:
+            - generic [ref=f1e244]: ISO 9001:2015
+            - generic [ref=f1e245]: ISO 14001:2015
+            - generic [ref=f1e246]: ISO 45001:2018
+          - paragraph [ref=f1e247]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f1e250]:
+      - link [ref=f1e251] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f1e252]
+      - link [ref=f1e255] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f1e256]
+  - button "Open Next.js Dev Tools" [ref=f1e264] [cursor=pointer]

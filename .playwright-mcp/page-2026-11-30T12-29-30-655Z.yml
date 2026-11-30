@@ -1,0 +1,96 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e2]:
+    - banner [ref=f6e3]:
+      - generic [ref=f6e4]:
+        - generic [ref=f6e5]:
+          - link "ANB A.N. BROTHERS" [ref=f6e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f6e7]: ANB
+            - generic [ref=f6e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f6e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f6e12]:
+      - generic [ref=f6e17]:
+        - generic [ref=f6e18]: ISO 9001 · 14001 · 45001 Certified Contractor
+        - heading "Industrial Painting, Sandblasting & Protective Coating Contractors" [level=1] [ref=f6e22]
+        - paragraph [ref=f6e23]: Continuing 30+ years of family legacy in industrial excellence. Serving Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat Since 1995 — Specialized in Anti-Corrosive Epoxy/PU Coatings, Abrasive Sandblasting & 24/7 Plant Maintenance.
+        - generic [ref=f6e24]:
+          - link "Explore Services" [ref=f6e25] [cursor=pointer]:
+            - /url: /services
+          - link "Download Company Profile" [ref=f6e26] [cursor=pointer]:
+            - /url: /AN-Brothers-Company-Profile.pdf
+    - contentinfo [ref=f6e30]:
+      - generic [ref=f6e31]:
+        - generic [ref=f6e32]:
+          - generic [ref=f6e33]:
+            - generic [ref=f6e34]:
+              - generic [ref=f6e35]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f6e37]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f6e38]: Established 1995 • Unique Color Contractors
+          - generic [ref=f6e39]:
+            - heading "Services" [level=3] [ref=f6e40]
+            - list [ref=f6e41]:
+              - listitem [ref=f6e42]:
+                - link "Industrial Painting Services" [ref=f6e43] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f6e44]:
+                - link "Sandblasting Services" [ref=f6e45] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f6e46]:
+                - link "Project Work & Maintenance Work" [ref=f6e47] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f6e48]:
+                - link "Residential Painting Work" [ref=f6e49] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f6e50]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f6e51]
+            - list [ref=f6e52]:
+              - listitem [ref=f6e53]:
+                - generic [ref=f6e54]: Bharuch
+              - listitem [ref=f6e55]:
+                - generic [ref=f6e56]: Ankleshwar GIDC
+              - listitem [ref=f6e57]:
+                - generic [ref=f6e58]: Dahej SEZ/PCPIR
+              - listitem [ref=f6e59]:
+                - generic [ref=f6e60]: Jhagadia GIDC
+              - listitem [ref=f6e61]:
+                - generic [ref=f6e62]: Panoli GIDC
+              - listitem [ref=f6e63]:
+                - generic [ref=f6e64]: Vilayat
+              - listitem [ref=f6e65]:
+                - generic [ref=f6e66]: Palsana / Surat
+          - generic [ref=f6e67]:
+            - heading "Statutory Compliance" [level=3] [ref=f6e68]
+            - generic [ref=f6e69]:
+              - generic [ref=f6e70]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f6e73]: "PF: SRBRH2624519009"
+              - generic [ref=f6e76]: "ESIC: 38000550870000606"
+        - generic [ref=f6e80]:
+          - generic [ref=f6e81]:
+            - generic [ref=f6e82]: ISO 9001:2015
+            - generic [ref=f6e83]: ISO 14001:2015
+            - generic [ref=f6e84]: ISO 45001:2018
+          - paragraph [ref=f6e85]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f6e88]:
+      - link [ref=f6e89] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f6e90]
+      - link [ref=f6e93] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f6e94]
+  - button "Open Next.js Dev Tools" [ref=f6e102] [cursor=pointer]

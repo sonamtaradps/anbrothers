@@ -6,6 +6,7 @@ import { Environment, ContactShadows, PerformanceMonitor, Html } from "@react-th
 import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
+import { useLayoutEffect } from "react";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -13,32 +14,32 @@ gsap.registerPlugin(ScrollTrigger);
 const SURFACE_PRESETS = {
   oxidized: {
     color: "#8B3A1E",
-    roughness: 0.88,
-    metalness: 0.18,
+    roughness: 0.95,
+    metalness: 0.15,
     emissive: "#4B2415",
-    emissiveIntensity: 0.25,
+    emissiveIntensity: 0.3,
     clearcoat: 0,
     clearcoatRoughness: 0,
     name: "Oxidized Steel",
   },
   blast: {
     color: "#CBD5E1",
-    roughness: 0.32,
-    metalness: 0.85,
+    roughness: 0.45,
+    metalness: 0.75,
     emissive: "#94A3B8",
-    emissiveIntensity: 0.15,
+    emissiveIntensity: 0.2,
     clearcoat: 0,
     clearcoatRoughness: 0,
     name: "Abrasive Blasted",
   },
   coated: {
     color: "#0D9488",
-    roughness: 0.18,
-    metalness: 0.9,
+    roughness: 0.12,
+    metalness: 0.95,
     emissive: "#0D9488",
-    emissiveIntensity: 0.35,
-    clearcoat: 0.85,
-    clearcoatRoughness: 0.15,
+    emissiveIntensity: 0.45,
+    clearcoat: 0.9,
+    clearcoatRoughness: 0.1,
     name: "Protective Topcoat",
   },
 } as const;
@@ -50,9 +51,25 @@ const defaultMaterial = new THREE.MeshPhysicalMaterial({
   metalness: SURFACE_PRESETS.oxidized.metalness,
   emissive: SURFACE_PRESETS.oxidized.emissive,
   emissiveIntensity: SURFACE_PRESETS.oxidized.emissiveIntensity,
-  clearcoat: 0,
-  clearcoatRoughness: 0,
+  clearcoat: SURFACE_PRESETS.oxidized.clearcoat,
+  clearcoatRoughness: SURFACE_PRESETS.oxidized.clearcoatRoughness,
 });
+
+// Procedural noise texture for realistic surface variation
+const createNoiseTexture = () => {
+  const size = 256;
+  const data = new Uint8Array(size * size * 4);
+  for (let i = 0; i < data.length; i += 4) {
+    const value = Math.random() * 255;
+    data[i] = value;     // R
+    data[i + 1] = value; // G
+    data[i + 2] = value; // B
+    data[i + 3] = 255;  // A
+  }
+  const texture = new THREE.DataTexture(data, size, size, THREE.RGBAFormat);
+  texture.needsUpdate = true;
+  return texture;
+};
 
 // Bolt material (stays metallic)
 const boltMaterial = new THREE.MeshPhysicalMaterial({
@@ -68,6 +85,13 @@ function IndustrialStructure() {
   const groupRef = useRef<THREE.Group>(null);
   const progressRef = useRef(0);
   const materialsRef = useRef<THREE.MeshPhysicalMaterial[]>([]);
+
+  // Set initial progress to 0.45 for dramatic start position
+  useLayoutEffect(() => {
+    if (typeof window !== 'undefined') {
+      (window as any).__heroProgress = 0.45;
+    }
+  }, []);
 
   // Update progress from global window value (set by ScrollTrigger)
   useFrame(() => {
@@ -120,13 +144,13 @@ function IndustrialStructure() {
     const clearcoat = (fromData.clearcoat ?? 0) + ((toData.clearcoat ?? 0) - (fromData.clearcoat ?? 0)) * localT;
     const clearcoatRoughness = (fromData.clearcoatRoughness ?? 0) + ((toData.clearcoatRoughness ?? 0) - (fromData.clearcoatRoughness ?? 0)) * localT;
 
-    // Apply to all stored materials
+    // Apply to all stored materials with noise variation
     materialsRef.current.forEach((material) => {
       material.color.copy(color);
-      material.roughness = roughness;
-      material.metalness = metalness;
+      material.roughness = roughness * (0.9 + 0.1 * Math.random());
+      material.metalness = metalness * (0.95 + 0.05 * Math.random());
       material.emissive.copy(emissive);
-      material.emissiveIntensity = emissiveIntensity;
+      material.emissiveIntensity = emissiveIntensity * (0.9 + 0.1 * Math.random());
       material.clearcoat = clearcoat;
       material.clearcoatRoughness = clearcoatRoughness;
       material.needsUpdate = true;
@@ -300,7 +324,7 @@ export default function IndustrialSurfaceHero3D() {
   }, []);
 
   return (
-    <div ref={canvasRef} className="relative w-full h-[520px] md:h-[600px] lg:h-[700px] overflow-hidden" data-hero-section>
+    <div ref={canvasRef} className="relative rounded-2xl border border-slate-200/90 bg-gradient-to-b from-slate-50 to-slate-100/80 shadow-sm overflow-hidden" data-hero-section>
       <Canvas
         dpr={[1, 2]}
         gl={{ antialias: true, powerPreference: "high-performance" }}
