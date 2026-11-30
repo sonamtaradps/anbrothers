@@ -65,11 +65,11 @@ export const company = {
     { category: "Complete Mechanical Tools & Tackle Suite", count: 1 },
   ],
   clients: [
-    "Spectrum Dyes & Chemicals Pvt. Ltd.",
     "Spectrum Auxichem Pvt. Ltd.",
+    "Spectrum Dyes & Chemicals Pvt. Ltd.",
     "Garden Silk Mills Limited",
     "Surat Textile Mills Limited",
-    "NPICSL (CETP - New Palsana Industrial Co-operative Society Ltd.)",
+    "NPICSL (CETP)",
     "Shree Technika (Jhagadia)",
     "General Engineering (Bharuch)",
     "Ravi Engineering",

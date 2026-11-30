@@ -1,0 +1,61 @@
+[     112ms] [INFO] %cDownload the React DevTools for a better development experience: https://react.dev/link/react-devtools font-weight:bold @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     127ms] [LOG] [HMR] connected @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     375ms] [WARNING] THREE.Clock: This module has been deprecated. Please use THREE.Timer instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     408ms] [ERROR] Attempted to synchronously unmount a root while React was already rendering. React cannot finish unmounting the root until the current render has completed, which may lead to a race condition. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:1037
+[     709ms] NotFoundError: Failed to execute 'removeChild' on 'Node': The node to be removed is not a child of this node.
+    at removeChildFromContainer (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:11820:128)
+    at runWithFiberInDEV (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:777:74)
+    at commitDeletionEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:7930:21)
+    at recursivelyTraverseMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8059:13)
+    at commitMutationEffectsOnFiber (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:8192:17)
+    at flushMutationEffects (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9673:21)
+    at commitRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9631:395)
+    at completeRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9596:13)
+    at completeRootWhenReady (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9074:9)
+    at performWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9046:25)
+    at performSyncWorkOnRoot (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10148:9)
+    at flushSyncWorkAcrossRoots_impl (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:10064:316)
+    at flushSyncWork$1 (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:9118:86)
+    at ReactDOMHydrationRoot.unmount.ReactDOMRoot.unmount (http://localhost:3000/_next/static/chunks/1daa_next_dist_compiled_react-dom_cjs_react-dom-client_development_0mp0cp_t-ezj9.js:16660:13)
+    at Html.useLayoutEffect (http://localhost:3000/_next/static/chunks/node_modules_13wz8drp2nxtq._.js:2573:37)
+    at Object.react_stack_bottom_frame (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:14674:25)
+    at B (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:8857:70)
+    at Ta (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12047:107)
+    at wu (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12001:32)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12689:45)
+    at ln (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12641:46)
+    at En (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12704:41)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12779:25)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12868:64)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12863:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12799:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+    at Qn (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12783:74)
+    at Wm (http://localhost:3000/_next/static/chunks/node_modules_%40react-three_fiber_dist_0-shm7y3fbonm._.js:12881:25)
+[     710ms] [WARNING] %s
+
+%s
+ An error occurred in the <div> component. Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://react.dev/link/error-boundaries to learn more about error boundaries. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761
+[     721ms] [WARNING] THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead. @ http://localhost:3000/_next/static/chunks/node_modules_next_dist_05y3oi5z9mc_3._.js:761

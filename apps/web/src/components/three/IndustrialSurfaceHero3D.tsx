@@ -29,7 +29,7 @@ const SURFACE_PRESETS = {
     emissiveIntensity: 0.15,
     clearcoat: 0,
     clearcoatRoughness: 0,
-    name: "SA 2.5 Blast",
+    name: "Abrasive Blasted",
   },
   coated: {
     color: "#0D9488",
@@ -39,7 +39,7 @@ const SURFACE_PRESETS = {
     emissiveIntensity: 0.35,
     clearcoat: 0.85,
     clearcoatRoughness: 0.15,
-    name: "Teal Topcoat",
+    name: "Protective Topcoat",
   },
 } as const;
 
@@ -347,41 +347,15 @@ export default function IndustrialSurfaceHero3D() {
         </Suspense>
       </Canvas>
 
-      {/* DOM Micro-captions - OUTSIDE Canvas, positioned absolutely */}
-      <div className="pointer-events-none absolute bottom-6 left-6 right-6 z-10">
-        <div className="flex flex-col items-start gap-1 max-w-xs">
-          <div className="text-[10px] font-semibold tracking-widest uppercase text-slate-500">
-            Surface Transformation Zone
+      {/* Clean flex footer bar at bottom - outside Canvas */}
+      <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-10">
+        <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-4 py-3 bg-white/90 border-t border-slate-200">
+          <div className="text-xs font-medium text-slate-600">
+            Scroll to Reveal: Oxidized → Blasted → Coated
           </div>
-          <div className="text-xs font-medium text-slate-600/80">
-            Scroll: Oxidized Steel → SA 2.5 Blast → Teal Topcoat
+          <div className="text-xs font-mono text-slate-700">
+            Industrial Vessel & Flange Assembly
           </div>
-        </div>
-      </div>
-
-      {/* Zone indicators - DOM, outside canvas */}
-      <div className="pointer-events-none absolute top-6 right-6 z-10">
-        <div className="flex flex-col gap-2 items-end" id="zone-indicators">
-          <div className="flex items-center gap-2 text-right">
-            <div className="w-2 h-2 rounded-full bg-[#8B3A1E]" />
-            <span className="text-[10px] font-mono text-slate-500">Zone 1: Oxidized</span>
-          </div>
-          <div className="flex items-center gap-2 text-right">
-            <div className="w-2 h-2 rounded-full bg-[#CBD5E1]" />
-            <span className="text-[10px] font-mono text-slate-500">Zone 2: SA 2.5 Blast</span>
-          </div>
-          <div className="flex items-center gap-2 text-right">
-            <div className="w-2 h-2 rounded-full bg-[#0D9488]" />
-            <span className="text-[10px] font-mono text-slate-500">Zone 3: Teal Topcoat</span>
-          </div>
-        </div>
-      </div>
-
-      {/* Assembly label - DOM, bottom right - outside Canvas */}
-      <div className="pointer-events-none absolute bottom-6 right-6 z-10 text-right">
-        <div className="bg-white/95 backdrop-blur-sm rounded-lg border border-slate-200 px-3 py-2 shadow-sm">
-          <div className="text-[10px] font-semibold tracking-widest uppercase text-slate-500">Assembly</div>
-          <div className="text-xs font-mono text-slate-700">Horizontal Girder + Pressure Vessel Flange</div>
         </div>
       </div>
     </div>

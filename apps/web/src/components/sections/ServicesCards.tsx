@@ -8,30 +8,30 @@ const SERVICES = [
   {
     title: "Industrial Painting Services",
     href: "/services/industrial-painting",
-    description: "Anti-corrosive epoxy & polyurethane coatings for machinery, structures, tanks & piping. C5-M marine grade systems.",
+    description: "High-performance anti-corrosive coatings, large-scale industrial painting, advanced color matching, and full project estimating to maintenance programs.",
     icon: Brush,
-    badge: "ISO 12944-5",
+    badge: "Protective Coatings",
   },
   {
     title: "Sandblasting Services",
     href: "/services/sandblasting",
-    description: "SA 2.5 / SA 3 blast cleaning to ISO 8501-1. Copper slag, steel grit & garnet media. Mobile & in-shop capability.",
+    description: "State-of-the-art abrasive sandblasting using high-quality manmade abrasives to remove rust, scale, and contaminants for a clean, consistent metal blast profile.",
     icon: Wind,
-    badge: "SA 2.5 Certified",
+    badge: "Surface Preparation",
   },
   {
     title: "Project Work & Maintenance Work",
     href: "/services/project-maintenance",
-    description: "Turnkey coating projects & AMC contracts. 24/7 plant shutdown support. NACE/SSPC certified inspectors on staff.",
+    description: "Turnkey project planning, management, execution, and monitoring alongside facility and equipment inspections, repairs, upgrades, and replacements.",
     icon: Wrench,
-    badge: "24/7 Support",
+    badge: "24/7 Plant Support",
   },
   {
     title: "Residential Painting Work",
     href: "/services/residential-painting",
-    description: "Interior & exterior residential painting. Premium-quality finishes with durable, weather-resistant coatings.",
+    description: "Complete surface preparation, priming, and durable interior/exterior finishes for homes, apartments, bungalows, and villas.",
     icon: Home,
-    badge: "Quality Finish",
+    badge: "Interior & Exterior",
   },
 ] as const;
 
@@ -73,7 +73,7 @@ function ServiceCard({ service }: { service: typeof SERVICES[number] }) {
 
 export default function ServicesCards() {
   return (
-    <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24" id="services">
+    <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 scroll-mt-24" id="services">
       <div className="mx-auto max-w-6xl">
         <div className="text-center mb-10 md:mb-14">
           <h2 className="font-display text-3xl md:text-4xl font-bold text-slate-900 tracking-tight">
@@ -83,7 +83,7 @@ export default function ServicesCards() {
             Industrial Painting, Sandblasting, Project & Maintenance, and Residential Painting services across Gujarat.
           </p>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-6 md:gap-8 w-full max-w-full min-w-0">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8 w-full max-w-full min-w-0">
           {SERVICES.map((service) => (
             <ServiceCard key={service.title} service={service} />
           ))}

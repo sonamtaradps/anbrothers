@@ -35,7 +35,7 @@ export default function Page() {
               </h1>
 
               <p className="mb-8 max-w-xl text-lg text-slate-600 leading-relaxed">
-                {company.legacy.statement} Serving Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat Since 1995 — Specialized in Anti-Corrosive Epoxy/PU Coatings, SA 2.5 Abrasive Blasting & 24/7 Plant Maintenance.
+                {company.legacy.statement} Serving Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat Since 1995 — Specialized in Anti-Corrosive Epoxy/PU Coatings, Abrasive Sandblasting & 24/7 Plant Maintenance.
               </p>
               <div className="flex flex-col gap-3 sm:flex-row">
                 <Link
@@ -63,7 +63,7 @@ export default function Page() {
       </section>
 
       {/* Section 2: Authority Metrics Rail (Arc Summit style) */}
-      <AuthorityMetricsRail />
+      <div id="metrics" tabIndex={-1}><AuthorityMetricsRail /></div>
 
       {/* Section 3: Clients Showcase (Arc Summit style) */}
       <ClientsShowcase />

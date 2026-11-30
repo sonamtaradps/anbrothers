@@ -47,7 +47,7 @@ function MetricItem({ metric }: { metric: typeof METRICS[number] }) {
 
 export default function AuthorityMetricsRail() {
   return (
-    <section className="py-12 md:py-16 bg-white border-y border-slate-200" id="authority-metrics">
+    <section className="py-12 md:py-16 bg-white border-y border-slate-200 scroll-mt-24" id="authority-metrics">
       <div className="container mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mx-auto max-w-6xl">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-10 sm:justify-center items-center">

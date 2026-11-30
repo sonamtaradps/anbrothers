@@ -1,0 +1,141 @@
+- generic [active] [ref=f4e1]:
+  - generic [ref=f4e2]:
+    - banner [ref=f4e3]:
+      - generic [ref=f4e4]:
+        - generic [ref=f4e5]:
+          - link "ANB A.N. BROTHERS" [ref=f4e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=f4e7]: ANB
+            - generic [ref=f4e9]: A.N. BROTHERS
+          - button "Toggle menu" [ref=f4e10]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /quote
+    - main [ref=f4e12]:
+      - generic [ref=f4e13]:
+        - generic [ref=f4e15]:
+          - generic [ref=f4e16]: Core Service Offerings
+          - heading "Our Services" [level=1] [ref=f4e21]
+          - paragraph [ref=f4e22]: Specialized industrial painting, sandblasting, project & maintenance, and residential painting services
+        - generic [ref=f4e26]:
+          - generic [ref=f4e27]:
+            - generic [ref=f4e28]: Industrial Painting Services
+            - heading "Industrial Painting Services" [level=3] [ref=f4e39]
+            - paragraph [ref=f4e40]: High-performance protective coatings against corrosion & rust, large-scale industrial painting, advanced color matching, estimating to maintenance programs
+            - link "View Details" [ref=f4e41] [cursor=pointer]:
+              - /url: /services/industrial-painting
+          - generic [ref=f4e45]:
+            - generic [ref=f4e46]: Sandblasting Services
+            - heading "Sandblasting Services" [level=3] [ref=f4e57]
+            - paragraph [ref=f4e58]: Steel & metal surface cleaning/preparation using high-quality manmade abrasives for a clean, consistent blast profile
+            - link "View Details" [ref=f4e59] [cursor=pointer]:
+              - /url: /services/sandblasting
+          - generic [ref=f4e63]:
+            - generic [ref=f4e64]: Project Work &
+            - heading "Project Work & Maintenance Work" [level=3] [ref=f4e71]
+            - paragraph [ref=f4e72]: Turnkey project planning, management, execution, monitoring; equipment & facility inspections, repairs, upgrades, replacements
+            - link "View Details" [ref=f4e73] [cursor=pointer]:
+              - /url: /services/project-maintenance
+          - generic [ref=f4e77]:
+            - generic [ref=f4e78]: Residential Painting Work
+            - heading "Residential Painting Work" [level=3] [ref=f4e87]
+            - paragraph [ref=f4e88]: Interior & exterior painting, surface preparation, priming for homes, apartments, bungalows, villas
+            - link "View Details" [ref=f4e89] [cursor=pointer]:
+              - /url: /services/residential-painting
+        - generic [ref=f4e95]:
+          - heading "Responsibility & Contract Framework" [level=2] [ref=f4e96]
+          - generic [ref=f4e97]:
+            - paragraph [ref=f4e98]: "Our contractual framework is designed for clarity and operational excellence:"
+            - generic [ref=f4e99]:
+              - generic [ref=f4e104]:
+                - heading "24/7 Service" [level=4] [ref=f4e105]
+                - paragraph [ref=f4e106]: Round-the-clock service available as per client requirement
+              - generic [ref=f4e112]:
+                - heading "Direct Supervision" [level=4] [ref=f4e113]
+                - paragraph [ref=f4e114]: Work executed under direct client supervision
+              - generic [ref=f4e119]:
+                - heading "Adherence to Standing Orders" [level=4] [ref=f4e120]
+                - paragraph [ref=f4e121]: Compliance with client standing orders and procedures
+              - generic [ref=f4e126]:
+                - heading "Annual Renewal" [level=4] [ref=f4e127]
+                - paragraph [ref=f4e128]: Contracts renewed annually in April
+              - generic [ref=f4e134]:
+                - heading "Advance Notice" [level=4] [ref=f4e135]
+                - paragraph [ref=f4e136]: 1-month advance notice for termination
+              - generic [ref=f4e141]:
+                - heading "Billing Terms" [level=4] [ref=f4e142]
+                - paragraph [ref=f4e143]: Monthly billing cleared by the 10th via A/c payee cheque or NEFT/RTGS
+            - paragraph [ref=f4e145]: All contracts are renewed annually in April with 1-month advance notice for termination. Monthly billing is cleared by the 10th via A/c payee cheque or NEFT/RTGS.
+    - contentinfo [ref=f4e146]:
+      - generic [ref=f4e147]:
+        - generic [ref=f4e148]:
+          - generic [ref=f4e149]:
+            - generic [ref=f4e150]:
+              - generic [ref=f4e151]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f4e153]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f4e154]: Established 1995 • Unique Color Contractors
+          - generic [ref=f4e155]:
+            - heading "Services" [level=3] [ref=f4e156]
+            - list [ref=f4e157]:
+              - listitem [ref=f4e158]:
+                - link "Industrial Painting Services" [ref=f4e159] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f4e160]:
+                - link "Sandblasting Services" [ref=f4e161] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f4e162]:
+                - link "Project Work & Maintenance Work" [ref=f4e163] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f4e164]:
+                - link "Residential Painting Work" [ref=f4e165] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f4e166]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f4e167]
+            - list [ref=f4e168]:
+              - listitem [ref=f4e169]:
+                - generic [ref=f4e170]: Bharuch
+              - listitem [ref=f4e171]:
+                - generic [ref=f4e172]: Ankleshwar GIDC
+              - listitem [ref=f4e173]:
+                - generic [ref=f4e174]: Dahej SEZ/PCPIR
+              - listitem [ref=f4e175]:
+                - generic [ref=f4e176]: Jhagadia GIDC
+              - listitem [ref=f4e177]:
+                - generic [ref=f4e178]: Panoli GIDC
+              - listitem [ref=f4e179]:
+                - generic [ref=f4e180]: Vilayat
+              - listitem [ref=f4e181]:
+                - generic [ref=f4e182]: Palsana / Surat
+          - generic [ref=f4e183]:
+            - heading "Statutory Compliance" [level=3] [ref=f4e184]
+            - generic [ref=f4e185]:
+              - generic [ref=f4e186]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f4e189]: "PF: SRBRH2624519009"
+              - generic [ref=f4e192]: "ESIC: 38000550870000606"
+        - generic [ref=f4e196]:
+          - generic [ref=f4e197]:
+            - generic [ref=f4e198]: ISO 9001:2015
+            - generic [ref=f4e199]: ISO 14001:2015
+            - generic [ref=f4e200]: ISO 45001:2018
+          - paragraph [ref=f4e201]: © 2026 A.N. Brothers. All rights reserved.
+    - generic [ref=f4e204]:
+      - link [ref=f4e205] [cursor=pointer]:
+        - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - button "WhatsApp" [ref=f4e206]
+      - link [ref=f4e209] [cursor=pointer]:
+        - /url: tel:+919725013450
+        - button "Call Now" [ref=f4e210]
+  - button "Open Next.js Dev Tools" [ref=f4e218] [cursor=pointer]
