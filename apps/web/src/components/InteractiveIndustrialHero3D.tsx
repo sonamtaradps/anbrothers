@@ -1,9 +1,9 @@
 "use client";
 
 import React from "react";
-import { useRef, useEffect, Suspense, useState } from "react";
+import { useRef, useEffect, Suspense, useState, useEffect as useLayoutEffect } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { ContactShadows, PresentationControls, Center, Html } from "@react-three/drei";
+import { ContactShadows, PresentationControls, Center, Html, useGLTF } from "@react-three/drei";
 import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -54,7 +54,59 @@ class ModelErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBounda
   }
 }
 
-// Beveled Steel Specimen Model - Procedural fallback
+// Hero Assembly 3D Model loaded from GLB
+function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
+  const gltf = useGLTF("/models/hero-assembly.glb") as { scene: THREE.Group; nodes?: any; materials?: any };
+
+  // Fallback to procedural steel specimen if scene is not available
+  if (!gltf?.scene) {
+    console.warn("Failed to load hero-assembly.glb, using fallback");
+    return <SteelSpecimen scrollProgress={scrollProgress} />;
+  }
+
+  // Extract the scene from the GLB
+  const scene = gltf.scene;
+  const groupRef = useRef<THREE.Group>(null);
+  const targetRotation = useRef({ x: 0, y: 0 });
+  const currentRotation = useRef({ x: 0, y: 0 });
+
+  // Spring-damped pointer tilt + scroll-driven rotation
+  useFrame(() => {
+    if (!groupRef.current) return;
+
+    currentRotation.current.x += (targetRotation.current.x - currentRotation.current.x) * 0.08;
+    currentRotation.current.y += (targetRotation.current.y - currentRotation.current.y) * 0.08;
+
+    // Scroll-driven Y rotation: -0.35 to +1.45 rad
+    const scrollRotY = -0.35 + scrollProgress * 1.8;
+    currentRotation.current.y += (scrollRotY - currentRotation.current.y) * 0.05;
+
+    groupRef.current.rotation.x = currentRotation.current.x;
+    groupRef.current.rotation.y = currentRotation.current.y;
+  });
+
+  // Handle mouse move for interactive tilt
+  const handlePointerMove = (e: React.PointerEvent) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    const y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
+    targetRotation.current.y = x * 0.15;
+    targetRotation.current.x = y * 0.1;
+  };
+
+  // Clone scene instances to avoid mutations
+  const clonedScene = scene.clone();
+
+  return (
+    <Center>
+      <group ref={groupRef} name="hero-assembly" onPointerMove={handlePointerMove}>
+        <primitive object={clonedScene} />
+      </group>
+    </Center>
+  );
+}
+
+// Beveled Steel Specimen Model - Procedural fallback when GLB fails
 function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
   const meshRef = useRef<THREE.Group>(null);
   const targetRotation = useRef({ x: 0, y: 0 });
@@ -64,11 +116,9 @@ function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
   useFrame(() => {
     if (!meshRef.current) return;
 
-    // Smooth rotation lerp for mouse interaction (spring physics)
     currentRotation.current.x += (targetRotation.current.x - currentRotation.current.x) * 0.08;
     currentRotation.current.y += (targetRotation.current.y - currentRotation.current.y) * 0.08;
 
-    // Scroll-driven Y rotation: -0.35 to +1.45 rad
     const scrollRotY = -0.35 + scrollProgress * 1.8;
     currentRotation.current.y += (scrollRotY - currentRotation.current.y) * 0.05;
 
@@ -76,7 +126,6 @@ function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
     meshRef.current.rotation.y = currentRotation.current.y;
   });
 
-  // Handle mouse move for interactive tilt
   const handlePointerMove = (e: React.PointerEvent) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
@@ -126,12 +175,10 @@ function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
             ior={2.5}
           />
         </mesh>
-        {/* Accent teal stripes */}
         <mesh position={[0, 0, -depth / 2 - 0.01]}>
           <boxGeometry args={[width * 0.8, height * 0.4, 0.05]} />
           <meshPhysicalMaterial color={new THREE.Color("#0D9488")} metalness={0.8} roughness={0.18} />
         </mesh>
-        {/* Safety amber highlights */}
         <mesh position={[0, height / 2 - 0.3, 0]}>
           <boxGeometry args={[width * 0.3, 0.05, depth]} />
           <meshPhysicalMaterial color={new THREE.Color("#D97706")} metalness={0.75} roughness={0.22} />
@@ -217,42 +264,43 @@ function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
         }}
       >
         <Suspense fallback={<CanvasLoader />}>
-          {/* Safe local lighting - no external HDR required */}
-          <ambientLight intensity={0.4} color="#ffffff" />
+          {/* Bright studio lighting - Industrial steel environment */}
+          <ambientLight intensity={0.5} color="#ffffff" />
 
-          {/* Key directional light with shadows - Industrial studio lighting */}
+          {/* Key directional light from upper right - bright studio */}
           <directionalLight
-            position={[6, 12, 6]}
-            intensity={3.2}
+            position={[8, 12, 8]}
+            intensity={4.5}
+            color="#ffffff"
             castShadow
             shadow-mapSize-width={2048}
             shadow-mapSize-height={2048}
             shadow-camera-near={0.5}
-            shadow-camera-far={30}
-            shadow-camera-left={-10}
-            shadow-camera-right={10}
-            shadow-camera-top={10}
-            shadow-camera-bottom={-10}
+            shadow-camera-far={40}
+            shadow-camera-left={-15}
+            shadow-camera-right={15}
+            shadow-camera-top={15}
+            shadow-camera-bottom={-15}
             shadow-bias={-0.0005}
           />
 
-          {/* Fill light from opposite side - cooler */}
-          <directionalLight position={[-5, 5, -6]} intensity={1.0} color="#E2E8F0" />
+          {/* Fill light from opposite side - cool white */}
+          <directionalLight position={[-6, 6, -8]} intensity={1.8} color="#E2E8F0" />
 
           {/* Rim light for edge definition - warm accent */}
-          <directionalLight position={[0, -8, -8]} intensity={0.6} color="#FEF3C7" />
+          <directionalLight position={[0, -8, -10]} intensity={0.8} color="#FEF3C7" />
 
           {/* Ground contact shadows on Warm Alabaster (#F8FAFC) background */}
           <ContactShadows
-            position={[0, -1.65, 0]}
-            opacity={0.38}
-            scale={8}
-            blur={2.4}
+            position={[0, -1.75, 0]}
+            opacity={0.35}
+            scale={10}
+            blur={2.8}
             color="#F8FAFC"
           />
 
-          {/* Procedural beveled steel specimen with scroll choreography */}
-          <SteelSpecimen scrollProgress={scrollProgress} />
+          {/* Hero Assembly Model from GLB with scroll animation */}
+          <HeroAssemblyModel scrollProgress={scrollProgress} />
 
           {/* PresentationControls for click-drag inspection without hijacking page scroll */}
           <PresentationControls
@@ -261,7 +309,7 @@ function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
             snap
             speed={1.5}
             zoom={1}
-            polar={[-0.25, 0.35]}
+            polar={[-0.3, 0.4]}
             azimuth={[-Math.PI / 2, Math.PI / 2]}
           />
         </Suspense>
@@ -274,7 +322,6 @@ export default function InteractiveIndustrialHero3D() {
   const canvasContainerRef = useRef<HTMLDivElement>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
 
-  // ScrollTrigger setup for smooth 220vh scroll choreography
   useEffect(() => {
     const ctx: gsap.Context = gsap.context(() => {
       const container = canvasContainerRef.current;
@@ -298,7 +345,7 @@ export default function InteractiveIndustrialHero3D() {
     <section
       ref={canvasContainerRef}
       id="hero-3d"
-      className="relative min-h-[220vh] w-full"
+      className="relative min-h-[240vh] w-full pt-28 sm:pt-32"
       aria-label="Interactive Industrial Hero"
     >
       {/* Sticky viewport with 3D canvas on right, content on left */}

@@ -13,7 +13,7 @@ function patternToUrl(svg: string) {
 
 export default function BottomConversionBanner() {
   return (
-    <section className="relative overflow-hidden bg-[var(--color-foreground)] border-t border-[var(--color-border)] py-16 md:py-24 lg:py-28 scroll-mt-24" id="conversion-banner">
+    <section className="relative overflow-hidden bg-[var(--color-foreground)] border-t border-[var(--color-border)] py-16 md:py-24 lg:py-28 scroll-mt-32" id="conversion-banner">
       {/* Subtle background pattern */}
       <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-[var(--color-primary)]/5 via-transparent to-transparent" />
       <div className={`absolute inset-0 bg-[url("data:image/svg+xml,${patternToUrl(patternSvg)}")] opacity-50`} />

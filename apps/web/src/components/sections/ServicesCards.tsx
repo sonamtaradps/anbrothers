@@ -152,7 +152,7 @@ export default function ServicesCards() {
   };
 
   return (
-    <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 scroll-mt-24" id="services">
+    <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 scroll-mt-32" id="services">
       <div className="mx-auto max-w-7xl">
         {/* Section Header */}
         <div className="text-center mb-12 lg:mb-16">
