@@ -1,8 +1,9 @@
 "use client";
 
+import React from "react";
 import { useRef, useEffect, Suspense, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Environment, ContactShadows, PresentationControls, Center, Html } from "@react-three/drei";
+import { ContactShadows, PresentationControls, Center, Html } from "@react-three/drei";
 import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -12,104 +13,52 @@ gsap.registerPlugin(ScrollTrigger);
 // Canvas Loader
 function CanvasLoader() {
   return (
-    <Html center className="flex flex-col items-center gap-3 text-slate-600">
+    <Html center className="flex flex-col items-center gap-3 p-4">
       <div className="w-8 h-8 border-2 border-[var(--color-primary)] border-t-transparent rounded-full animate-spin" />
-      <span className="text-xs font-medium tracking-widest uppercase">Loading Industrial Assembly...</span>
+      <span className="text-xs font-medium tracking-widest uppercase text-slate-600">
+        Loading Industrial Assembly...
+      </span>
     </Html>
   );
 }
 
-// Beveled Steel Specimen Model
+// Error Boundary Component
+interface ErrorBoundaryProps {
+  children: React.ReactNode;
+  fallback: React.ReactNode;
+}
+
+interface ErrorBoundaryState {
+  hasError: boolean;
+}
+
+class ModelErrorBoundary extends React.Component<ErrorBoundaryProps, ErrorBoundaryState> {
+  constructor(props: ErrorBoundaryProps) {
+    super(props);
+    this.state = { hasError: false };
+  }
+
+  static getDerivedStateFromError() {
+    return { hasError: true };
+  }
+
+  componentDidCatch(error: Error, errorInfo: React.ErrorInfo) {
+    console.error("WebGL/Model Error:", error, errorInfo);
+  }
+
+  render() {
+    if (this.state.hasError) {
+      return this.props.fallback;
+    }
+    return this.props.children;
+  }
+}
+
+// Beveled Steel Specimen Model - Procedural fallback
 function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
-  const meshRef = useRef<THREE.Mesh>(null);
+  const meshRef = useRef<THREE.Group>(null);
   const targetRotation = useRef({ x: 0, y: 0 });
   const currentRotation = useRef({ x: 0, y: 0 });
-  const [materialsReady, setMaterialsReady] = useState(false);
-
-  // Build beveled steel specimen geometry + materials on mount
-  useEffect(() => {
-    if (meshRef.current || materialsReady) return;
-
-    // Beveled rectangular prism (pressure vessel flange cross-section)
-    const shape = new THREE.Shape();
-    const width = 2.0;
-    const height = 1.2;
-    const depth = 0.8;
-    const bevel = 0.12;
-
-    shape.moveTo(-width / 2 + bevel, -height / 2);
-    shape.lineTo(width / 2 - bevel, -height / 2);
-    shape.quadraticCurveTo(width / 2, -height / 2, width / 2, -height / 2 + bevel);
-    shape.lineTo(width / 2, height / 2 - bevel);
-    shape.quadraticCurveTo(width / 2, height / 2, width / 2 - bevel, height / 2);
-    shape.lineTo(-width / 2 + bevel, height / 2);
-    shape.quadraticCurveTo(-width / 2, height / 2, -width / 2, height / 2 - bevel);
-    shape.lineTo(-width / 2, -height / 2 + bevel);
-    shape.quadraticCurveTo(-width / 2, -height / 2, -width / 2 + bevel, -height / 2);
-
-    const extrudeSettings: THREE.ExtrudeGeometryOptions = {
-      depth: depth,
-      bevelEnabled: true,
-      bevelSegments: 8,
-      bevelSize: bevel * 0.6,
-      bevelThickness: bevel * 0.6,
-      bevelOffset: 0,
-    };
-
-    const geometry = new THREE.ExtrudeGeometry(shape, extrudeSettings);
-    geometry.center();
-    geometry.computeVertexNormals();
-
-    // Deep Slate base with Industrial Teal & Safety Amber accents
-    const material = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color("#0F172A"),
-      metalness: 0.65,
-      roughness: 0.28,
-      clearcoat: 0.35,
-      clearcoatRoughness: 0.15,
-      envMapIntensity: 1.4,
-      reflectivity: 0.85,
-      ior: 2.5,
-      transmission: 0,
-      thickness: 0,
-    });
-
-    // Accent materials for edges/flanges
-    const accentMaterial = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color("#0D9488"),
-      metalness: 0.8,
-      roughness: 0.18,
-      clearcoat: 0.5,
-      clearcoatRoughness: 0.08,
-      envMapIntensity: 1.6,
-      reflectivity: 0.95,
-      ior: 2.8,
-    });
-
-    const highlightMaterial = new THREE.MeshPhysicalMaterial({
-      color: new THREE.Color("#D97706"),
-      metalness: 0.75,
-      roughness: 0.22,
-      clearcoat: 0.45,
-      clearcoatRoughness: 0.1,
-      envMapIntensity: 1.5,
-      reflectivity: 0.9,
-      ior: 2.6,
-    });
-
-    const materials = [material, accentMaterial, highlightMaterial];
-
-    const mesh = new THREE.Mesh(geometry, materials);
-    mesh.castShadow = true;
-    mesh.receiveShadow = true;
-    meshRef.current = mesh;
-    setMaterialsReady(true);
-
-    return () => {
-      geometry.dispose();
-      materials.forEach((m) => m.dispose());
-    };
-  }, [materialsReady]);
 
   // Spring-damped pointer tilt + scroll-driven rotation
   useFrame(() => {
@@ -131,19 +80,68 @@ function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
   const handlePointerMove = (e: React.PointerEvent) => {
     const rect = e.currentTarget.getBoundingClientRect();
     const x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
-    const y = -(((e.clientY - rect.top) / rect.height) * 2 - 1);
+    const y = -((e.clientY - rect.top) / rect.height) * 2 + 1;
     targetRotation.current.y = x * 0.15;
     targetRotation.current.x = y * 0.1;
   };
 
+  // Build the procedural beveled steel specimen geometry
+  const shape = new THREE.Shape();
+  const width = 2.0;
+  const height = 1.2;
+  const depth = 0.8;
+  const bevel = 0.12;
+
+  shape.moveTo(-width / 2 + bevel, -height / 2);
+  shape.lineTo(width / 2 - bevel, -height / 2);
+  shape.quadraticCurveTo(width / 2, -height / 2, width / 2, -height / 2 + bevel);
+  shape.lineTo(width / 2, height / 2 - bevel);
+  shape.quadraticCurveTo(width / 2, height / 2, width / 2 - bevel, height / 2);
+  shape.lineTo(-width / 2 + bevel, height / 2);
+  shape.quadraticCurveTo(-width / 2, height / 2, -width / 2, height / 2 - bevel);
+  shape.lineTo(-width / 2, -height / 2 + bevel);
+  shape.quadraticCurveTo(-width / 2, -height / 2, -width / 2 + bevel, -height / 2);
+
+  const extrudeSettings: THREE.ExtrudeGeometryOptions = {
+    depth: depth,
+    bevelEnabled: true,
+    bevelSegments: 8,
+    bevelSize: bevel * 0.6,
+    bevelThickness: bevel * 0.6,
+    bevelOffset: 0,
+  };
+
   return (
     <Center>
-      <group ref={meshRef} name="steel-specimen" onPointerMove={handlePointerMove} />
+      <group ref={meshRef} name="steel-specimen" onPointerMove={handlePointerMove}>
+        <mesh geometry={new THREE.ExtrudeGeometry(shape, extrudeSettings)}>
+          <meshPhysicalMaterial
+            color={new THREE.Color("#0F172A")}
+            metalness={0.65}
+            roughness={0.28}
+            clearcoat={0.35}
+            clearcoatRoughness={0.15}
+            envMapIntensity={1.4}
+            reflectivity={0.85}
+            ior={2.5}
+          />
+        </mesh>
+        {/* Accent teal stripes */}
+        <mesh position={[0, 0, -depth / 2 - 0.01]}>
+          <boxGeometry args={[width * 0.8, height * 0.4, 0.05]} />
+          <meshPhysicalMaterial color={new THREE.Color("#0D9488")} metalness={0.8} roughness={0.18} />
+        </mesh>
+        {/* Safety amber highlights */}
+        <mesh position={[0, height / 2 - 0.3, 0]}>
+          <boxGeometry args={[width * 0.3, 0.05, depth]} />
+          <meshPhysicalMaterial color={new THREE.Color("#D97706")} metalness={0.75} roughness={0.22} />
+        </mesh>
+      </group>
     </Center>
   );
 }
 
-// Progress Rail Component
+// Progress Rail Component - Clean, no stray horizontal lines
 function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
   const steps = [
     { id: "01", label: "Abrasive Sandblasting", threshold: 0 },
@@ -160,7 +158,7 @@ function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
   const activeIndex = getActiveStep(scrollProgress);
 
   return (
-    <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 mt-8 md:mt-10 p-3 md:p-4 bg-white/80 backdrop-blur-sm rounded-xl border border-slate-200 shadow-sm">
+    <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 mt-8 md:mt-10 p-3 md:p-4 bg-white/80 backdrop-blur-sm rounded-xl border border-slate-200 shadow-sm overflow-hidden">
       {steps.map((step, index) => {
         const isActive = index === activeIndex;
         const isPassed = index < activeIndex;
@@ -201,68 +199,74 @@ function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
   );
 }
 
-// 3D Canvas Component
+// 3D Canvas Component with Error Boundary
 function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
   return (
-    <Canvas
-      dpr={[1, 2]}
-      gl={{ antialias: true, powerPreference: "high-performance" }}
-      camera={{ position: [0, 0.5, 4.8], fov: 30 }}
-      shadows
-      onCreated={({ gl }) => {
-        gl.setPixelRatio(Math.min(window.devicePixelRatio, 2));
-      }}
-    >
-      <Suspense fallback={<CanvasLoader />}>
-        {/* Studio lighting environment */}
-        <Environment preset="studio" background={false} resolution={256} />
+    <ModelErrorBoundary fallback={<CanvasLoader />}>
+      <Canvas
+        dpr={[1, 2]}
+        gl={{ antialias: true, powerPreference: "high-performance" }}
+        camera={{ position: [0, 0.5, 4.8], fov: 30 }}
+        shadows
+        onCreated={({ gl }) => {
+          gl.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+          console.log("Canvas created successfully");
+        }}
+        onError={(error) => {
+          console.error("WebGL Context Error:", error);
+        }}
+      >
+        <Suspense fallback={<CanvasLoader />}>
+          {/* Safe local lighting - no external HDR required */}
+          <ambientLight intensity={0.4} color="#ffffff" />
 
-        {/* Key directional light with shadows - Industrial studio lighting */}
-        <directionalLight
-          position={[6, 12, 6]}
-          intensity={3.2}
-          castShadow
-          shadow-mapSize-width={2048}
-          shadow-mapSize-height={2048}
-          shadow-camera-near={0.5}
-          shadow-camera-far={30}
-          shadow-camera-left={-10}
-          shadow-camera-right={10}
-          shadow-camera-top={10}
-          shadow-camera-bottom={-10}
-          shadow-bias={-0.0005}
-        />
+          {/* Key directional light with shadows - Industrial studio lighting */}
+          <directionalLight
+            position={[6, 12, 6]}
+            intensity={3.2}
+            castShadow
+            shadow-mapSize-width={2048}
+            shadow-mapSize-height={2048}
+            shadow-camera-near={0.5}
+            shadow-camera-far={30}
+            shadow-camera-left={-10}
+            shadow-camera-right={10}
+            shadow-camera-top={10}
+            shadow-camera-bottom={-10}
+            shadow-bias={-0.0005}
+          />
 
-        {/* Fill light from opposite side - cooler */}
-        <directionalLight position={[-5, 5, -6]} intensity={1.0} color="#E2E8F0" />
+          {/* Fill light from opposite side - cooler */}
+          <directionalLight position={[-5, 5, -6]} intensity={1.0} color="#E2E8F0" />
 
-        {/* Rim light for edge definition - warm accent */}
-        <directionalLight position={[0, -8, -8]} intensity={0.6} color="#FEF3C7" />
+          {/* Rim light for edge definition - warm accent */}
+          <directionalLight position={[0, -8, -8]} intensity={0.6} color="#FEF3C7" />
 
-        {/* Ground contact shadows on Warm Alabaster (#F8FAFC) background */}
-        <ContactShadows
-          position={[0, -1.65, 0]}
-          opacity={0.38}
-          scale={8}
-          blur={2.4}
-          color="#F8FAFC"
-        />
+          {/* Ground contact shadows on Warm Alabaster (#F8FAFC) background */}
+          <ContactShadows
+            position={[0, -1.65, 0]}
+            opacity={0.38}
+            scale={8}
+            blur={2.4}
+            color="#F8FAFC"
+          />
 
-        {/* Procedural beveled steel specimen with spring physics and scroll choreography */}
-        <SteelSpecimen scrollProgress={scrollProgress} />
+          {/* Procedural beveled steel specimen with scroll choreography */}
+          <SteelSpecimen scrollProgress={scrollProgress} />
 
-        {/* PresentationControls for click-drag inspection without hijacking page scroll */}
-        <PresentationControls
-          global={false}
-          cursor
-          snap
-          speed={1.5}
-          zoom={1}
-          polar={[-0.25, 0.35]}
-          azimuth={[-Math.PI / 2, Math.PI / 2]}
-        />
-      </Suspense>
-    </Canvas>
+          {/* PresentationControls for click-drag inspection without hijacking page scroll */}
+          <PresentationControls
+            global={false}
+            cursor
+            snap
+            speed={1.5}
+            zoom={1}
+            polar={[-0.25, 0.35]}
+            azimuth={[-Math.PI / 2, Math.PI / 2]}
+          />
+        </Suspense>
+      </Canvas>
+    </ModelErrorBoundary>
   );
 }
 
@@ -330,7 +334,7 @@ export default function InteractiveIndustrialHero3D() {
               <a
                 href="/AN-Brothers-Company-Profile.pdf"
                 download="AN-Brothers-Company-Profile.pdf"
-                className="group w-full sm:w-auto px-6 md:px-8 py-3.5 text-sm md:text-base font-semibold text-[var(--color-foreground)] shadow-lg transition-all duration-300 hover:bg-[var(--color-primary)] hover:text-white hover:shadow-[var(--color-primary)]/40 flex items-center justify-center gap-2 rounded-xl bg-white border border-slate-200 whitespace-nowrap"
+                className="group w-full sm:w-auto px-6 md:px-8 py-3.5 text-sm md:text:base font-semibold text-[var(--color-foreground)] shadow-lg transition-all duration-300 hover:bg-[var(--color-primary)] hover:text-white hover:shadow-[var(--color-primary)]/40 flex items-center justify-center gap-2 rounded-xl bg-white border border-slate-200 whitespace-nowrap"
               >
                 Download Company Profile
               </a>
