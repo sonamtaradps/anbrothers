@@ -2,8 +2,9 @@
 
 import Link from "next/link";
 import { cn } from "@workspace/ui/lib/utils";
-import { ArrowRight, Brush, Wind, Wrench, Home } from "lucide-react";
+import { ArrowRight, Brush, Wind, Wrench, Home, X } from "lucide-react";
 import ViewportVideo from "@/components/ui/ViewportVideo";
+import { useState } from "react";
 
 const SERVICES = [
   {
@@ -14,6 +15,7 @@ const SERVICES = [
     badge: "Protective Coatings",
     video: "/media/section-coating.mp4",
     scope: "Epoxy · Polyurethane · Zinc-Rich Primers · Airless Spray · DFT Verification",
+    verifiedMetric: "15,00,000+ Sq. Ft. (Spectrum Dyes, 14 Aug 2024)",
   },
   {
     title: "Sandblasting Services",
@@ -23,6 +25,7 @@ const SERVICES = [
     badge: "Surface Preparation",
     video: "/media/section-beam-blasting.mp4",
     scope: "Sa 2.5 / Sa 3 Blast Profile · Premium Manmade Abrasives · Dust Suppression · ISO 8501 / SSPC-SP Compliance",
+    verifiedMetric: "3,000+ Tons & 1,50,000 Sq. M. (NPICSL, 30 Jul 2024)",
   },
   {
     title: "Project Work & Maintenance Work",
@@ -32,6 +35,7 @@ const SERVICES = [
     badge: "24/7 Plant Support",
     video: "/media/section-pipe-blasting.mp4",
     scope: "Turnkey Execution · Shutdown Maintenance · Equipment Upgrades · 24/7 Emergency Response · Plant Inspections",
+    verifiedMetric: "Triple ISO 9001/14001/45001",
   },
   {
     title: "Residential Painting Work",
@@ -41,17 +45,25 @@ const SERVICES = [
     badge: "Interior & Exterior",
     video: "/media/section-fleet.mp4",
     scope: "Surface Prep & Priming · Interior / Exterior Finishes · Apartments · Bungalows · Villas · Weatherproof Coatings",
+    verifiedMetric: "30+ Years Legacy (Since 1995)",
   },
 ] as const;
 
-function ServiceRow({ service, index, reverse }: { service: typeof SERVICES[number]; index: number; reverse: boolean }) {
-  const Icon = service.icon;
+interface ServiceRowProps {
+  service: typeof SERVICES[number];
+  index: number;
+  reverse: boolean;
+  onClick: () => void;
+}
+
+function ServiceRow({ service, index, reverse, onClick }: ServiceRowProps) {
   const stepNumber = String(index + 1).padStart(2, "0");
 
   return (
     <article
+      onClick={onClick}
       className={cn(
-        "relative flex flex-col lg:flex-row gap-8 lg:gap-12 py-16 lg:py-20 min-h-[480px] lg:min-h-[520px]",
+        "relative flex flex-col lg:flex-row gap-8 lg:gap-12 py-16 lg:py-20 min-h-[480px] lg:min-h-[520px] cursor-pointer transform transition-transform duration-300 hover:scale-102",
         reverse ? "lg:flex-row-reverse" : ""
       )}
       style={{ borderTop: index > 0 ? "1px solid #E2E8F0" : "none" }}
@@ -91,7 +103,15 @@ function ServiceRow({ service, index, reverse }: { service: typeof SERVICES[numb
           {service.title}
         </h3>
 
-        {/* Scope Highlights - Verified Company Profile 8.0 */}
+        {/* Verified Metric - Company Profile 8.0 */}
+        <div className="mb-6 lg:mb-8">
+          <span className="inline-flex items-center gap-2 px-3 py-1.5 rounded-lg bg-slate-100 border border-slate-200 text-sm font-semibold text-[var(--color-foreground)]">
+            <span className="font-mono text-xs tracking-wider">Verified:</span>
+            <span className="font-mono text-xs">{service.verifiedMetric}</span>
+          </span>
+        </div>
+
+        {/* Scope Highlights */}
         <div className="mb-6 lg:mb-8 flex flex-wrap gap-2 text-sm text-[var(--color-muted-foreground)]">
           <span className="font-medium text-[var(--color-foreground)]">Scope:</span>
           <span className="font-mono text-xs px-2 py-0.5 rounded bg-slate-100 border border-slate-200">
@@ -108,6 +128,9 @@ function ServiceRow({ service, index, reverse }: { service: typeof SERVICES[numb
         <Link
           href={service.href}
           className="inline-flex items-center gap-2 whitespace-nowrap text-base font-semibold text-[var(--color-primary)] hover:gap-3 transition-all duration-300"
+          onClick={(e) => {
+            e.stopPropagation();
+          }}
         >
           <span className="relative">View Service Details</span>
           <ArrowRight className="h-5 w-5 flex-shrink-0 transition-transform group-hover:translate-x-1" />
@@ -118,6 +141,16 @@ function ServiceRow({ service, index, reverse }: { service: typeof SERVICES[numb
 }
 
 export default function ServicesCards() {
+  const [modalService, setModalService] = useState<typeof SERVICES[number] | null>(null);
+
+  const handleServiceClick = (service: typeof SERVICES[number]) => {
+    setModalService(service);
+  };
+
+  const closeModal = () => {
+    setModalService(null);
+  };
+
   return (
     <section className="container mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 scroll-mt-24" id="services">
       <div className="mx-auto max-w-7xl">
@@ -139,10 +172,55 @@ export default function ServicesCards() {
               service={service}
               index={index}
               reverse={index % 2 === 1}
+              onClick={() => handleServiceClick(service)}
             />
           ))}
         </div>
       </div>
+
+      {/* Project Gallery Modal */}
+      {modalService && (
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 backdrop-blur-sm"
+          onClick={closeModal}
+        >
+          <div className="relative w-full max-w-4xl mx-4 overflow-hidden rounded-xl bg-white shadow-2xl">
+            <button
+              onClick={closeModal}
+              className="absolute top-4 right-4 z-10 flex items-center justify-center w-10 h-10 rounded-full bg-white/90 hover:bg-white shadow-lg transition-all duration-200"
+            >
+              <X className="h-5 w-5 text-slate-700" />
+            </button>
+            <div className="aspect-video w-full">
+              <ViewportVideo src={modalService.video} />
+            </div>
+            <div className="p-6 md:p-8">
+              <h3 className="font-display text-2xl md:text-3xl font-bold text-[var(--color-foreground)] mb-3">
+                {modalService.title}
+              </h3>
+              <p className="text-[var(--color-muted-foreground)] mb-4">
+                {modalService.description}
+              </p>
+              <div className="flex flex-wrap gap-2 text-sm mb-4">
+                <span className="font-medium text-[var(--color-foreground)]">Scope:</span>
+                <span className="font-mono text-xs px-2 py-0.5 rounded bg-slate-100 border border-slate-200">
+                  {modalService.scope}
+                </span>
+              </div>
+              <div className="flex items-center justify-end gap-3">
+                <Link
+                  href={modalService.href}
+                  className="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-semibold text-[var(--color-foreground)] bg-slate-100 hover:bg-slate-200 rounded-full transition-all duration-200"
+                  onClick={closeModal}
+                >
+                  View Details
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
+            </div>
+          </div>
+        </div>
+      )}
     </section>
   );
 }

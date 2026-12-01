@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { Phone, FileCheck, ArrowRight, Shield, Award, Truck, Wrench } from "lucide-react";
+import { Phone, FileCheck, ArrowRight, Shield, Award, Truck, Wrench, MessageCircle } from "lucide-react";
 import { cn } from "@workspace/ui/lib/utils";
 import ViewportVideo from "@/components/ui/ViewportVideo";
 
@@ -68,21 +68,30 @@ export default function BottomConversionBanner() {
             Contact our team for immediate assistance with your painting, blasting, or maintenance needs across Gujarat's industrial corridors.
           </p>
 
-          {/* Dual CTA buttons */}
+          {/* Action Buttons - Call, WhatsApp, Quote */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 md:gap-4 mb-10 md:mb-12">
             <Link
               href="tel:+919725013450"
               className="group w-full sm:w-auto px-6 md:px-7 py-3 text-sm md:text-base font-semibold text-[var(--color-foreground)] shadow-lg transition-all duration-300 hover:bg-[var(--color-primary)] hover:text-white hover:shadow-[var(--color-primary)]/30 flex items-center justify-center gap-1.5 rounded-full bg-white"
             >
               <Phone className="h-4 w-4 group-hover:animate-bounce" />
-              Call Partner: +91 97250 13450
+              Call: +91 97250 13450
             </Link>
+            <a
+              href="https://wa.me/919725013450"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group w-full sm:w-auto px-6 md:px-7 py-3 text-sm md:text-base font-semibold text-[var(--color-foreground)] shadow-lg transition-all duration-300 hover:bg-[var(--color-primary)] hover:text-white hover:shadow-[var(--color-primary)]/30 flex items-center justify-center gap-1.5 rounded-full bg-white"
+            >
+              <MessageCircle className="h-4 w-4 flex-shrink-0" />
+              WhatsApp: +91 97250 13450
+            </a>
             <Link
-              href="/clients#appreciation-letters"
-              className="group w-full sm:w-auto px-6 md:px-7 py-3 text-sm md:text-base font-semibold text-white shadow-lg transition-all duration-300 hover:bg-teal-700 hover:shadow-teal-600/40 flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-primary)] whitespace-nowrap flex-nowrap"
+              href="/contact"
+              className="group w-full sm:w-auto px-6 md:px-7 py-3 text-sm md:text:base font-semibold text-white shadow-lg transition-all duration-300 hover:bg-teal-700 hover:shadow-teal-600/40 flex items-center justify-center gap-1.5 rounded-full bg-[var(--color-primary)] whitespace-nowrap flex-nowrap"
             >
               <FileCheck className="h-4 w-4 flex-shrink-0" />
-              <span className="whitespace-nowrap">Appreciation Letters from Our Clients</span>
+              <span className="whitespace-nowrap">Get a Quote</span>
               <ArrowRight className="h-4 w-4 group-hover:translate-x-1 transition-transform flex-shrink-0" />
             </Link>
           </div>
