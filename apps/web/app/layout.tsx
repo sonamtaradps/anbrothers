@@ -1,4 +1,4 @@
-import { Space_Grotesk, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google"
+import { Inter, Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google"
 import "@workspace/ui/globals.css"
 import { cn } from "@workspace/ui/lib/utils"
 import Navbar from "@/components/layout/Navbar"
@@ -6,7 +6,13 @@ import Footer from "@/components/layout/Footer"
 import MobileActionBar from "@/components/layout/MobileActionBar"
 import QuickActionBar from "@/components/layout/QuickActionBar"
 
-const fontDisplay = Space_Grotesk({ subsets: ['latin'], variable: '--font-display' })
+const fontDisplay = Inter({
+  subsets: ['latin'],
+  variable: '--font-display',
+  weight: ['400', '500', '600', '700'],
+  style: ['normal', 'italic'],
+  preload: true,
+})
 const fontSans = Plus_Jakarta_Sans({ subsets: ['latin'], variable: '--font-sans' })
 const fontMono = JetBrains_Mono({ subsets: ['latin'], variable: '--font-mono' })
 

@@ -1,0 +1,332 @@
+"use client";
+
+import { useRef, useEffect, Suspense, useState } from "react";
+import { Canvas, useFrame } from "@react-three/fiber";
+import { Environment, ContactShadows, Html, PresentationControls, Center, useGLTF } from "@react-three/drei";
+import * as THREE from "three";
+import { gsap } from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
+
+gsap.registerPlugin(ScrollTrigger);
+
+// Preload the GLTF model
+useGLTF.preload("/models/hero-assembly.glb");
+
+// Canvas Loader
+function CanvasLoader() {
+  return (
+    <Html center className="flex flex-col items-center gap-3 text-slate-600">
+      <div className="w-8 h-8 border-2 border-[var(--color-primary)] border-t-transparent rounded-full animate-spin" />
+      <span className="text-xs font-medium tracking-widest uppercase">Loading Industrial Assembly...</span>
+    </Html>
+  );
+}
+
+// Model Component with PBR enhancement and spring physics
+function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
+  const groupRef = useRef<THREE.Group>(null);
+  const { scene } = useGLTF("/models/hero-assembly.glb");
+  const targetRotation = useRef({ x: 0, y: 0 });
+  const currentRotation = useRef({ x: 0, y: 0 });
+  const [materialsEnhanced, setMaterialsEnhanced] = useState(false);
+  const [modelScale, setModelScale] = useState(1);
+
+  // Auto-fit model to fill ~72% of viewport
+  useEffect(() => {
+    if (!groupRef.current) return;
+
+    const box = new THREE.Box3().setFromObject(groupRef.current);
+    const size = new THREE.Vector3();
+    box.getSize(size);
+    const maxDim = Math.max(size.x, size.y, size.z);
+    const targetScale = 3.5 / maxDim; // Scale to fit ~72% of canvas
+    setModelScale(targetScale);
+  }, []);
+
+  // Enhance materials once on mount
+  useEffect(() => {
+    if (!groupRef.current || materialsEnhanced) return;
+
+    groupRef.current.traverse((child) => {
+      if (child instanceof THREE.Mesh && child.material instanceof THREE.MeshStandardMaterial) {
+        const mat = child.material as THREE.MeshStandardMaterial;
+        mat.envMapIntensity = 1.35;
+        mat.roughness = 0.32;
+        mat.metalness = 0.45;
+        mat.needsUpdate = true;
+      }
+    });
+    setMaterialsEnhanced(true);
+  }, [materialsEnhanced]);
+
+  // Spring-damped pointer tilt + scroll-driven rotation
+  useFrame(() => {
+    if (!groupRef.current) return;
+
+    // Smooth rotation lerp for mouse interaction (spring physics)
+    currentRotation.current.x += (targetRotation.current.x - currentRotation.current.x) * 0.08;
+    currentRotation.current.y += (targetRotation.current.y - currentRotation.current.y) * 0.08;
+
+    // Scroll-driven Y rotation: -0.35 to +1.45 rad
+    const scrollRotY = -0.35 + scrollProgress * 1.8;
+    currentRotation.current.y += (scrollRotY - currentRotation.current.y) * 0.05;
+
+    if (groupRef.current) {
+      groupRef.current.rotation.x = currentRotation.current.x;
+      groupRef.current.rotation.y = currentRotation.current.y;
+    }
+  });
+
+  // Handle mouse move for interactive tilt
+  const handlePointerMove = (e: React.PointerEvent) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = ((e.clientX - rect.left) / rect.width) * 2 - 1;
+    const y = -(((e.clientY - rect.top) / rect.height) * 2 - 1);
+    targetRotation.current.y = x * 0.15;
+    targetRotation.current.x = y * 0.1;
+  };
+
+  return (
+    <Center>
+      <group
+        ref={groupRef}
+        name="hero-assembly"
+        scale={modelScale}
+        onPointerMove={handlePointerMove}
+      >
+        <primitive object={scene} />
+      </group>
+    </Center>
+  );
+}
+
+// Progress Rail Component (replaces boxed 01/02/03 grid)
+function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
+  const steps = [
+    { id: "01", label: "Abrasive Sandblasting", threshold: 0 },
+    { id: "02", label: "Protective Teal Coating", threshold: 0.335 },
+    { id: "03", label: "24/7 Plant Execution", threshold: 0.665 },
+  ] as const;
+
+  const getActiveStep = (progress: number): number => {
+    if (progress >= steps[2].threshold) return 2;
+    if (progress >= steps[1].threshold) return 1;
+    return 0;
+  };
+
+  const activeIndex = getActiveStep(scrollProgress);
+
+  return (
+    <div className="flex flex-wrap items-center justify-center gap-2 md:gap-4 mt-8 md:mt-10 p-3 md:p-4 bg-white/80 backdrop-blur-sm rounded-xl border border-slate-200 shadow-sm">
+      {steps.map((step, index) => {
+        const isActive = index === activeIndex;
+        const isPassed = index < activeIndex;
+        const nextStep = steps[index + 1];
+        const progressToNext = nextStep
+          ? Math.min(1, Math.max(0, (scrollProgress - step.threshold) / (nextStep.threshold - step.threshold)))
+          : 1;
+
+        return (
+          <div
+            key={step.id}
+            className={`flex items-center gap-2 px-3 py-2 rounded-lg transition-all duration-500 relative ${
+              isActive
+                ? "text-[var(--color-primary)] font-semibold"
+                : isPassed
+                ? "text-slate-600"
+                : "text-slate-400"
+            }`}
+          >
+            <span className="font-mono text-xs md:text-sm font-bold whitespace-nowrap">
+              {step.id}
+            </span>
+            <span className="whitespace-nowrap font-medium text-xs md:text-sm hidden sm:inline">
+              {step.label}
+            </span>
+            {/* Progress bar between steps */}
+            {index < steps.length - 1 && (
+              <div className="hidden md:block absolute -right-[calc(50%+1rem)] top-1/2 -translate-y-1/2 w-[calc(100%+2rem)] h-1 bg-slate-200 rounded-full overflow-hidden">
+                <div
+                  className="h-full bg-[var(--color-primary)] transition-all duration-500 ease-out"
+                  style={{ width: `${progressToNext * 100}%` }}
+                />
+              </div>
+            )}
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+// 3D Canvas Component
+function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
+  return (
+    <Canvas
+      dpr={[1, 2]}
+      gl={{ antialias: true, powerPreference: "high-performance" }}
+      camera={{ position: [0, 0.5, 4.8], fov: 30 }}
+      shadows
+      onCreated={({ gl }) => {
+        gl.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+      }}
+    >
+      <Suspense fallback={<CanvasLoader />}>
+        {/* Studio lighting environment */}
+        <Environment preset="studio" background={false} resolution={256} />
+
+        {/* Key directional light with shadows - Industrial studio lighting */}
+        <directionalLight
+          position={[6, 12, 6]}
+          intensity={3.2}
+          castShadow
+          shadow-mapSize-width={2048}
+          shadow-mapSize-height={2048}
+          shadow-camera-near={0.5}
+          shadow-camera-far={30}
+          shadow-camera-left={-10}
+          shadow-camera-right={10}
+          shadow-camera-top={10}
+          shadow-camera-bottom={-10}
+          shadow-bias={-0.0005}
+        />
+
+        {/* Fill light from opposite side - cooler */}
+        <directionalLight position={[-5, 5, -6]} intensity={1.0} color="#E2E8F0" />
+
+        {/* Rim light for edge definition - warm accent */}
+        <directionalLight position={[0, -8, -8]} intensity={0.6} color="#FEF3C7" />
+
+        {/* Ground contact shadows on Warm Alabaster (#F8FAFC) background */}
+        <ContactShadows
+          position={[0, -1.65, 0]}
+          opacity={0.38}
+          scale={8}
+          blur={2.4}
+          color="#F8FAFC"
+        />
+
+        {/* The loaded GLTF model with spring physics and scroll choreography */}
+        <HeroAssemblyModel scrollProgress={scrollProgress} />
+
+        {/* PresentationControls for click-drag inspection without hijacking page scroll */}
+        <PresentationControls
+          global={false}
+          cursor
+          snap
+          speed={1.5}
+          zoom={1}
+          polar={[-0.25, 0.35]}
+          azimuth={[-Math.PI / 2, Math.PI / 2]}
+        />
+      </Suspense>
+    </Canvas>
+  );
+}
+
+export default function InteractiveIndustrialHero3D() {
+  const canvasContainerRef = useRef<HTMLDivElement>(null);
+  const [scrollProgress, setScrollProgress] = useState(0);
+
+  // ScrollTrigger setup for smooth 260vh scroll choreography
+  useEffect(() => {
+    const ctx: gsap.Context = gsap.context(() => {
+      const container = canvasContainerRef.current;
+      if (!container) return;
+
+      ScrollTrigger.create({
+        trigger: container,
+        start: "top top",
+        end: "bottom top",
+        scrub: 1,
+        onUpdate: (self) => {
+          setScrollProgress(self.progress);
+        },
+      });
+    }, canvasContainerRef);
+
+    return () => ctx.revert();
+  }, []);
+
+  return (
+    <section
+      ref={canvasContainerRef}
+      id="hero-3d"
+      className="relative h-[260vh] w-full"
+      aria-label="Interactive Industrial Hero"
+    >
+      {/* Sticky viewport with 3D canvas on right, content on left */}
+      <div className="sticky top-0 h-screen w-full flex flex-col lg:flex-row">
+        {/* LEFT COLUMN - Always Crisp & Readable Content */}
+        <div className="flex-1 lg:w-1/2 flex flex-col justify-center px-4 sm:px-6 lg:px-10 xl:px-16 py-12 md:py-0">
+          <div className="max-w-xl mx-auto lg:mx-0 w-full">
+            {/* Triple ISO Pill */}
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/90 backdrop-blur-sm border border-slate-200 shadow-sm mb-6 md:mb-8">
+              <span className="font-mono text-xs md:text-sm font-semibold text-[var(--color-primary)] tracking-wider">
+                ISO 9001:2015 · 14001:2015 · 45001:2018 Certified Contractor
+              </span>
+            </div>
+
+            {/* Main Headline */}
+            <h1 className="font-display font-bold leading-[0.96] tracking-[-0.03em] text-[var(--color-foreground)] mb-6 md:mb-8" style={{ fontSize: "clamp(2.5rem, 5vw, 4.5rem)" }}>
+              Industrial Painting, Sandblasting & Protective Coating Contractors
+            </h1>
+
+            {/* Sub-headline */}
+            <p className="text-[var(--color-muted-foreground)] max-w-lg mb-8 md:mb-10 leading-relaxed" style={{ fontSize: "clamp(1rem, 1.5vw, 1.125rem)" }}>
+              Continuing 30+ years of family legacy since 1995 across Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat.
+            </p>
+
+            {/* CTA Buttons */}
+            <div className="flex flex-col sm:flex-row items-center gap-4 mb-10 md:mb-12">
+              <a
+                href="#services"
+                className="group w-full sm:w-auto px-6 md:px-8 py-3.5 text-sm md:text-base font-semibold text-white shadow-lg transition-all duration-300 hover:shadow-[var(--color-primary)]/40 flex items-center justify-center gap-2 rounded-xl bg-[var(--color-primary)] whitespace-nowrap"
+              >
+                Explore Services
+              </a>
+              <a
+                href="/AN-Brothers-Company-Profile.pdf"
+                download="AN-Brothers-Company-Profile.pdf"
+                className="group w-full sm:w-auto px-6 md:px-8 py-3.5 text-sm md:text-base font-semibold text-[var(--color-foreground)] shadow-lg transition-all duration-300 hover:bg-[var(--color-primary)] hover:text-white hover:shadow-[var(--color-primary)]/40 flex items-center justify-center gap-2 rounded-xl bg-white border border-slate-200 whitespace-nowrap"
+              >
+                Download Company Profile
+              </a>
+            </div>
+
+            {/* Minimal Typographic Progress Rail */}
+            <ProgressRail scrollProgress={scrollProgress} />
+
+            {/* Scroll Cue */}
+            <div className="mt-8 md:mt-12 flex justify-center opacity-60 transition-opacity duration-500" style={{ opacity: scrollProgress > 0.1 ? 0 : 0.6 }}>
+              <span className="text-xs font-medium text-[var(--color-muted-foreground)] tracking-[0.1em] uppercase border-b border-[var(--color-border)] pb-1">
+                SCROLL TO EXPLORE SURFACE TRANSFORMATION
+              </span>
+            </div>
+          </div>
+        </div>
+
+        {/* RIGHT COLUMN - True 60fps 3D Interactive Hero Assembly */}
+        <div className="flex-1 lg:w-1/2 relative">
+          <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8 lg:p-12">
+            <div className="relative rounded-2xl border border-slate-200 bg-gradient-to-b from-slate-50 to-slate-100/90 shadow-[0_20px_40px_-12px_rgba(15,23,42,0.08)] overflow-hidden w-full h-full max-w-full">
+              <Hero3DCanvas scrollProgress={scrollProgress} />
+
+              {/* Clean footer bar at bottom - outside Canvas */}
+              <div className="pointer-events-none absolute bottom-0 left-0 right-0 z-10">
+                <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-2 px-4 py-3 bg-white/90 border-t border-slate-200">
+                  <div className="text-xs font-medium text-slate-600">
+                    Scroll: Oxidized → Blasted → Coated
+                  </div>
+                  <div className="text-xs font-mono text-slate-700">
+                    Pressure Vessel & Flange Assembly
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}

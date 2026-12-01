@@ -1,0 +1,290 @@
+- generic [active] [ref=f1e1]:
+  - generic [ref=f1e2]:
+    - banner [ref=f1e3]:
+      - generic [ref=f1e5]:
+        - link "A.N. Brothers Home" [ref=f1e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f1e7]: A.N. BROTHERS
+        - navigation [ref=f1e384]:
+          - link "Services" [ref=f1e385] [cursor=pointer]:
+            - /url: /services
+          - link "Fleet & Machinery" [ref=f1e386] [cursor=pointer]:
+            - /url: /fleet
+          - link "Clients & Proof" [ref=f1e387] [cursor=pointer]:
+            - /url: /clients
+          - link "About" [ref=f1e388] [cursor=pointer]:
+            - /url: /about
+        - generic [ref=f1e23]:
+          - link "Contact" [ref=f1e389] [cursor=pointer]:
+            - /url: /contact
+          - link "Request Site Quote" [ref=f1e24] [cursor=pointer]:
+            - /url: /contact
+    - main [ref=f1e27]:
+      - generic [ref=f1e28]:
+        - region "Interactive Industrial Hero" [ref=f1e120]:
+          - generic [ref=f1e121]:
+            - generic [ref=f1e123]:
+              - generic [ref=f1e124]: ISO 9001:2015 · 14001:2015 · 45001:2018 Certified Contractor
+              - heading "Industrial Painting, Sandblasting & Protective Coating Contractors" [level=1] [ref=f1e126]
+              - paragraph [ref=f1e127]: Continuing 30+ years of family legacy since 1995 across Bharuch, Ankleshwar GIDC, Dahej SEZ, Jhagadia & Surat.
+              - generic [ref=f1e128]:
+                - link "Explore Services" [ref=f1e129] [cursor=pointer]:
+                  - /url: "#services"
+                - link "Download Company Profile" [ref=f1e130] [cursor=pointer]:
+                  - /url: /AN-Brothers-Company-Profile.pdf
+              - generic [ref=f1e131]:
+                - generic [ref=f1e132]:
+                  - generic [ref=f1e133]: "01"
+                  - generic [ref=f1e390]: Abrasive Sandblasting
+                - generic [ref=f1e134]:
+                  - generic [ref=f1e135]: "02"
+                  - generic [ref=f1e393]: Protective Teal Coating
+                - generic [ref=f1e136]:
+                  - generic [ref=f1e137]: "03"
+                  - generic [ref=f1e396]: 24/7 Plant Execution
+              - generic [ref=f1e138]: SCROLL TO EXPLORE SURFACE TRANSFORMATION
+            - generic [ref=f1e142]:
+              - generic:
+                - generic:
+                  - generic: "Scroll: Oxidized → Blasted → Coated"
+                  - generic: Pressure Vessel & Flange Assembly
+        - generic [ref=f1e150]:
+          - generic [ref=f1e152]:
+            - generic [ref=f1e153]: 30+
+            - generic [ref=f1e154]: Years Industrial Legacy
+            - generic [ref=f1e155]: Since 1995
+          - generic [ref=f1e157]:
+            - generic [ref=f1e158]: 15,00,000+
+            - generic [ref=f1e159]: Sq Ft Coated
+            - generic [ref=f1e160]: Spectrum Verified
+          - generic [ref=f1e162]:
+            - generic [ref=f1e163]: 3,000+
+            - generic [ref=f1e164]: Tons Grit Blasted
+            - generic [ref=f1e165]: NPICSL Verified
+          - generic [ref=f1e167]:
+            - generic [ref=f1e168]: ISO
+            - generic [ref=f1e169]: 9001 · 14001 · 45001
+            - generic [ref=f1e170]: Certified Standards
+        - generic [ref=f1e173]:
+          - generic [ref=f1e174]:
+            - heading "Some of Our Clients" [level=2] [ref=f1e175]
+            - paragraph [ref=f1e176]: TRUSTED ACROSS GUJARAT'S INDUSTRIAL CORRIDORS
+          - generic [ref=f1e177]:
+            - generic [ref=f1e178]:
+              - generic [ref=f1e179]: Spectrum Auxichem
+              - generic [ref=f1e180]:
+                - paragraph [ref=f1e181]: Industrial
+                - paragraph [ref=f1e182]: Gujarat
+            - generic [ref=f1e183]:
+              - generic [ref=f1e184]: Spectrum Dyes
+              - generic [ref=f1e185]:
+                - paragraph [ref=f1e186]: Chemicals
+                - paragraph [ref=f1e187]: Palsana, Surat
+            - generic [ref=f1e188]:
+              - generic [ref=f1e189]: Garden Silk Mills
+              - generic [ref=f1e190]:
+                - paragraph [ref=f1e191]: Textiles
+                - paragraph [ref=f1e192]: Surat
+            - generic [ref=f1e193]:
+              - generic [ref=f1e194]: Surat Textile Mills
+              - generic [ref=f1e195]:
+                - paragraph [ref=f1e196]: Industrial
+                - paragraph [ref=f1e197]: Gujarat
+            - generic [ref=f1e198]:
+              - generic [ref=f1e199]: NPICSL
+              - generic [ref=f1e200]:
+                - paragraph [ref=f1e201]: Engineering
+                - paragraph [ref=f1e202]: Jhagadia GIDC
+            - generic [ref=f1e203]:
+              - generic [ref=f1e204]: Shree Technika
+              - generic [ref=f1e205]:
+                - paragraph [ref=f1e206]: Engineering
+                - paragraph [ref=f1e207]: Jhagadia
+            - generic [ref=f1e208]:
+              - generic [ref=f1e209]: General Engineering
+              - generic [ref=f1e210]:
+                - paragraph [ref=f1e211]: Engineering
+                - paragraph [ref=f1e212]: Bharuch
+            - generic [ref=f1e213]:
+              - generic [ref=f1e214]: Ravi Engineering
+              - generic [ref=f1e215]:
+                - paragraph [ref=f1e216]: Engineering
+                - paragraph [ref=f1e217]: Jhagadia
+            - generic [ref=f1e218]:
+              - generic [ref=f1e219]: UMA Engineering Works
+              - generic [ref=f1e220]:
+                - paragraph [ref=f1e221]: Engineering
+                - paragraph [ref=f1e222]: Jhagadia GIDC
+            - generic [ref=f1e223]:
+              - generic [ref=f1e224]: Adarsh Construction
+              - generic [ref=f1e225]:
+                - paragraph [ref=f1e226]: Construction
+                - paragraph [ref=f1e227]: Surat
+            - generic [ref=f1e228]:
+              - generic [ref=f1e229]: Unique Enterprise
+              - generic [ref=f1e230]:
+                - paragraph [ref=f1e231]: Enterprise
+                - paragraph [ref=f1e232]: Surat
+            - generic [ref=f1e233]:
+              - generic [ref=f1e234]: Unique Color Contractors
+              - generic [ref=f1e235]:
+                - paragraph [ref=f1e236]: Contractors
+                - paragraph [ref=f1e237]: Bharuch
+        - generic [ref=f1e239]:
+          - generic [ref=f1e240]:
+            - heading "Our Services" [level=2] [ref=f1e241]
+            - paragraph [ref=f1e242]: Industrial Painting, Sandblasting, Project & Maintenance, and Residential Painting services across Gujarat.
+          - generic [ref=f1e243]:
+            - article [ref=f1e244]:
+              - generic [ref=f1e245]: Protective Coatings
+              - generic [ref=f1e249]:
+                - generic [ref=f1e250]:
+                  - generic [ref=f1e251]: "01"
+                  - generic [ref=f1e252]: Service
+                - heading "Industrial Painting Services" [level=3] [ref=f1e253]
+                - generic [ref=f1e254]:
+                  - generic [ref=f1e255]: "Scope:"
+                  - generic [ref=f1e256]: Epoxy · Polyurethane · Zinc-Rich Primers · Airless Spray · DFT Verification
+                - paragraph [ref=f1e257]: High-performance anti-corrosive coatings, large-scale industrial painting, advanced color matching, and full project estimating to maintenance programs.
+                - link "View Service Details" [ref=f1e258] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+            - article [ref=f1e262]:
+              - generic [ref=f1e263]: Surface Preparation
+              - generic [ref=f1e267]:
+                - generic [ref=f1e268]:
+                  - generic [ref=f1e269]: "02"
+                  - generic [ref=f1e270]: Service
+                - heading "Sandblasting Services" [level=3] [ref=f1e271]
+                - generic [ref=f1e272]:
+                  - generic [ref=f1e273]: "Scope:"
+                  - generic [ref=f1e274]: Sa 2.5 / Sa 3 Blast Profile · Premium Manmade Abrasives · Dust Suppression · ISO 8501 / SSPC-SP Compliance
+                - paragraph [ref=f1e275]: State-of-the-art abrasive sandblasting using high-quality manmade abrasives to remove rust, scale, and contaminants for a clean, consistent metal blast profile.
+                - link "View Service Details" [ref=f1e276] [cursor=pointer]:
+                  - /url: /services/sandblasting
+            - article [ref=f1e280]:
+              - generic [ref=f1e281]: 24/7 Plant Support
+              - generic [ref=f1e285]:
+                - generic [ref=f1e286]:
+                  - generic [ref=f1e287]: "03"
+                  - generic [ref=f1e288]: Service
+                - heading "Project Work & Maintenance Work" [level=3] [ref=f1e289]
+                - generic [ref=f1e290]:
+                  - generic [ref=f1e291]: "Scope:"
+                  - generic [ref=f1e292]: Turnkey Execution · Shutdown Maintenance · Equipment Upgrades · 24/7 Emergency Response · Plant Inspections
+                - paragraph [ref=f1e293]: Turnkey project planning, management, execution, and monitoring alongside facility and equipment inspections, repairs, upgrades, and replacements.
+                - link "View Service Details" [ref=f1e294] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+            - article [ref=f1e298]:
+              - generic [ref=f1e299]: Interior & Exterior
+              - generic [ref=f1e303]:
+                - generic [ref=f1e304]:
+                  - generic [ref=f1e305]: "04"
+                  - generic [ref=f1e306]: Service
+                - heading "Residential Painting Work" [level=3] [ref=f1e307]
+                - generic [ref=f1e308]:
+                  - generic [ref=f1e309]: "Scope:"
+                  - generic [ref=f1e310]: Surface Prep & Priming · Interior / Exterior Finishes · Apartments · Bungalows · Villas · Weatherproof Coatings
+                - paragraph [ref=f1e311]: Complete surface preparation, priming, and durable interior/exterior finishes for homes, apartments, bungalows, and villas.
+                - link "View Service Details" [ref=f1e312] [cursor=pointer]:
+                  - /url: /services/residential-painting
+        - generic [ref=f1e320]:
+          - generic [ref=f1e323]:
+            - generic [ref=f1e324]:
+              - generic [ref=f1e325]: 13 Owned Machinery & Equipment Units
+              - generic [ref=f1e332]: 24/7 Plant Maintenance
+            - paragraph [ref=f1e336]: Our owned fleet of compressors, airless spray units, blasting hoppers, and support equipment ensures immediate mobilization and zero rental dependency across Gujarat's industrial corridors.
+          - generic [ref=f1e337]:
+            - generic [ref=f1e338]: ISO 9001 · 14001 · 45001
+            - generic [ref=f1e342]: 30+ Years Legacy Since 1995
+          - heading "Ready for Industrial Excellence?" [level=2] [ref=f1e346]
+          - paragraph [ref=f1e347]: Contact our team for immediate assistance with your painting, blasting, or maintenance needs across Gujarat's industrial corridors.
+          - generic [ref=f1e348]:
+            - 'link "Call Partner: +91 97250 13450" [ref=f1e349] [cursor=pointer]':
+              - /url: tel:+919725013450
+            - link "Appreciation Letters from Our Clients" [ref=f1e352] [cursor=pointer]:
+              - /url: /clients#appreciation-letters
+          - generic [ref=f1e361]:
+            - generic [ref=f1e362]:
+              - generic [ref=f1e363]: 24/7
+              - generic [ref=f1e364]: Emergency Response
+            - generic [ref=f1e365]:
+              - generic [ref=f1e366]: Pan-India
+              - generic [ref=f1e367]: Mobilization Capability
+            - generic [ref=f1e368]:
+              - generic [ref=f1e369]: Zero
+              - generic [ref=f1e370]: Safety Incidents
+            - generic [ref=f1e371]:
+              - generic [ref=f1e372]: 100%
+              - generic [ref=f1e373]: ISO Compliant
+    - contentinfo [ref=f1e41]:
+      - generic [ref=f1e42]:
+        - generic [ref=f1e43]:
+          - generic [ref=f1e44]:
+            - generic [ref=f1e45]:
+              - generic [ref=f1e46]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=f1e48]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=f1e49]: Established 1995 • Unique Color Contractors
+          - generic [ref=f1e50]:
+            - heading "Services" [level=3] [ref=f1e51]
+            - list [ref=f1e52]:
+              - listitem [ref=f1e53]:
+                - link "Industrial Painting Services" [ref=f1e54] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=f1e55]:
+                - link "Sandblasting Services" [ref=f1e56] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=f1e57]:
+                - link "Project Work & Maintenance Work" [ref=f1e58] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=f1e59]:
+                - link "Residential Painting Work" [ref=f1e60] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=f1e61]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=f1e62]
+            - list [ref=f1e63]:
+              - listitem [ref=f1e64]:
+                - generic [ref=f1e65]: Bharuch
+              - listitem [ref=f1e66]:
+                - generic [ref=f1e67]: Ankleshwar GIDC
+              - listitem [ref=f1e68]:
+                - generic [ref=f1e69]: Dahej SEZ/PCPIR
+              - listitem [ref=f1e70]:
+                - generic [ref=f1e71]: Jhagadia GIDC
+              - listitem [ref=f1e72]:
+                - generic [ref=f1e73]: Panoli GIDC
+              - listitem [ref=f1e74]:
+                - generic [ref=f1e75]: Vilayat
+              - listitem [ref=f1e76]:
+                - generic [ref=f1e77]: Palsana / Surat
+          - generic [ref=f1e78]:
+            - heading "Statutory Compliance" [level=3] [ref=f1e79]
+            - generic [ref=f1e80]:
+              - generic [ref=f1e81]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=f1e84]: "PF: SRBRH2624519009"
+              - generic [ref=f1e87]: "ESIC: 38000550870000606"
+        - generic [ref=f1e91]:
+          - generic [ref=f1e92]:
+            - generic [ref=f1e93]: ISO 9001:2015
+            - generic [ref=f1e94]: ISO 14001:2015
+            - generic [ref=f1e95]: ISO 45001:2018
+          - paragraph [ref=f1e96]: © 2026 A.N. Brothers. All rights reserved.
+    - generic:
+      - generic:
+        - link "WhatsApp" [ref=f1e402] [cursor=pointer]:
+          - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - link "Call Now" [ref=f1e406] [cursor=pointer]:
+          - /url: tel:+919725013450
+  - generic [ref=f1e114] [cursor=pointer]:
+    - button "Open Next.js Dev Tools" [ref=f1e115]
+    - generic [ref=f1e374]:
+      - button "Open issues overlay" [ref=f1e375]:
+        - generic [ref=f1e376]:
+          - generic [aria-hidden] [ref=f1e377]: "1"
+          - generic [ref=f1e378]: "2"
+        - generic [ref=f1e379]:
+          - text: Issue
+          - generic [aria-hidden] [ref=f1e380]: s
+      - button "Collapse issues badge" [ref=f1e381]
+  - alert [ref=f1e119]

@@ -2,8 +2,9 @@
 
 import { cn } from "@workspace/ui/lib/utils"
 import dynamic from "next/dynamic"
+import NorvaLoader from "@/components/NorvaLoader"
 
-const ScrollScrubbedHero = dynamic(() => import("@/components/ScrollScrubbedHero"), { ssr: false })
+const InteractiveIndustrialHero3D = dynamic(() => import("@/components/InteractiveIndustrialHero3D"), { ssr: false })
 const AuthorityMetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: false })
 const ClientsShowcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
 const ServicesCards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
@@ -12,8 +13,11 @@ const BottomConversionBanner = dynamic(() => import("@/components/sections/Botto
 export default function Page() {
   return (
     <div className="flex min-h-screen flex-col w-full overflow-x-clip">
-      {/* Section 1: 420vh Scroll-Scrubbed Video Hero */}
-      <ScrollScrubbedHero />
+      {/* NORVA Loader Overlay */}
+      <NorvaLoader />
+
+      {/* Section 1: 300vh Interactive 3D Industrial Hero */}
+      <InteractiveIndustrialHero3D />
 
       {/* Section 2: Authority Metrics Rail */}
       <div id="metrics" tabIndex={-1}><AuthorityMetricsRail /></div>

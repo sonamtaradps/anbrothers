@@ -1,0 +1,88 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - generic [ref=e4]:
+        - generic [ref=e5]:
+          - link "A.N. Brothers Home" [ref=e6] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e7]: A.N. BROTHERS
+          - generic [ref=e23]:
+            - link "Request Site Quote" [ref=e24] [cursor=pointer]:
+              - /url: /contact
+            - button "Toggle menu" [ref=e25]
+        - generic:
+          - navigation:
+            - link "Services":
+              - /url: /services
+            - link "Fleet & Machinery":
+              - /url: /fleet
+            - link "Clients & Proof":
+              - /url: /clients
+            - link "About":
+              - /url: /about
+            - link "Contact":
+              - /url: /contact
+            - link "Request Site Quote":
+              - /url: /contact
+    - main [ref=e27]
+    - contentinfo [ref=e41]:
+      - generic [ref=e42]:
+        - generic [ref=e43]:
+          - generic [ref=e44]:
+            - generic [ref=e45]:
+              - generic [ref=e46]: ANB
+              - text: A.N. Brothers
+            - paragraph [ref=e48]:
+              - text: Continuing 30+ years of family legacy in industrial excellence.
+              - generic [ref=e49]: Established 1995 • Unique Color Contractors
+          - generic [ref=e50]:
+            - heading "Services" [level=3] [ref=e51]
+            - list [ref=e52]:
+              - listitem [ref=e53]:
+                - link "Industrial Painting Services" [ref=e54] [cursor=pointer]:
+                  - /url: /services/industrial-painting
+              - listitem [ref=e55]:
+                - link "Sandblasting Services" [ref=e56] [cursor=pointer]:
+                  - /url: /services/sandblasting
+              - listitem [ref=e57]:
+                - link "Project Work & Maintenance Work" [ref=e58] [cursor=pointer]:
+                  - /url: /services/project-maintenance
+              - listitem [ref=e59]:
+                - link "Residential Painting Work" [ref=e60] [cursor=pointer]:
+                  - /url: /services/residential-painting
+          - generic [ref=e61]:
+            - heading "Industrial Corridors We Serve" [level=3] [ref=e62]
+            - list [ref=e63]:
+              - listitem [ref=e64]:
+                - generic [ref=e65]: Bharuch
+              - listitem [ref=e66]:
+                - generic [ref=e67]: Ankleshwar GIDC
+              - listitem [ref=e68]:
+                - generic [ref=e69]: Dahej SEZ/PCPIR
+              - listitem [ref=e70]:
+                - generic [ref=e71]: Jhagadia GIDC
+              - listitem [ref=e72]:
+                - generic [ref=e73]: Panoli GIDC
+              - listitem [ref=e74]:
+                - generic [ref=e75]: Vilayat
+              - listitem [ref=e76]:
+                - generic [ref=e77]: Palsana / Surat
+          - generic [ref=e78]:
+            - heading "Statutory Compliance" [level=3] [ref=e79]
+            - generic [ref=e80]:
+              - generic [ref=e81]: "GST: 24ABVFA4166B1ZI"
+              - generic [ref=e84]: "PF: SRBRH2624519009"
+              - generic [ref=e87]: "ESIC: 38000550870000606"
+        - generic [ref=e90]:
+          - generic [ref=e91]:
+            - generic [ref=e92]: ISO 9001:2015
+            - generic [ref=e93]: ISO 14001:2015
+            - generic [ref=e94]: ISO 45001:2018
+          - paragraph [ref=e95]: © 2026 A.N. Brothers. All rights reserved.
+    - generic:
+      - generic:
+        - link "WhatsApp" [ref=e97] [cursor=pointer]:
+          - /url: https://wa.me/919725013450?text=Hello%20A.N.%20Brothers%2C%20we%20would%20like%20to%20discuss%20an%20industrial%20painting%2F%20sandblasting%20requirement.
+        - link "Call Now" [ref=e101] [cursor=pointer]:
+          - /url: tel:+919725013450
+  - button "Open Next.js Dev Tools" [ref=e109] [cursor=pointer]

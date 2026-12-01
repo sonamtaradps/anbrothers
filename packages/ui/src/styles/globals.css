@@ -20,10 +20,10 @@
     --color-popover-foreground: #0F172A;
     --color-primary: #0D9488;
     --color-primary-foreground: #FFFFFF;
-    --color-secondary: #F4F6F9;
+    --color-secondary: #F8FAFC;
     --color-secondary-foreground: #0F172A;
     --color-muted: #F1F5F9;
-    --color-muted-foreground: #64748B;
+    --color-muted-foreground: #475569;
     --color-accent: #0D9488;
     --color-accent-foreground: #FFFFFF;
     --color-destructive: #B91C1C;
@@ -53,17 +53,43 @@
     --popover-foreground: #0F172A;
     --primary: #0D9488;
     --primary-foreground: #FFFFFF;
-    --secondary: #F4F6F9;
+    --secondary: #F8FAFC;
     --secondary-foreground: #0F172A;
     --muted: #F1F5F9;
-    --muted-foreground: #64748B;
+    --muted-foreground: #475569;
     --accent: #0D9488;
     --accent-foreground: #FFFFFF;
     --destructive: #B91C1C;
+    --destructive-foreground: #FFFFFF;
     --border: #E2E8F0;
     --input: #E2E8F0;
     --ring: #0D9488;
     --radius: 0.5rem;
+
+    /* Architectural White Design System - Fluid u unit system */
+    --u: clamp(0.72px, min(100vw / 1440, 100vh / 960), 1.5px);
+
+    /* Light palette */
+    --color-canvas: #FFFFFF;
+    --color-surface: #F8FAFC;
+    --color-surface-muted: #F1F5F9;
+    --color-primary-ink: #0F172A;
+    --color-primary-ink-muted: #475569;
+    --color-secondary-ink: #64748B;
+    --color-hairline: #E2E8F0;
+    --color-hairline-strong: #CBD5E1;
+
+    --color-teal: #0D9488;
+    --color-amber: #D97706;
+    --color-accent-lime: #84CC16;
+    --color-accent-cyan: #06B6D4;
+}
+
+/* Mobile override for u unit */
+@media (max-width: 760px) {
+  :root {
+    --u: 1px;
+  }
 }
 
 .dark {
@@ -98,4 +124,3 @@
     @apply bg-background text-foreground min-h-screen overflow-x-clip antialiased;
   }
 }
-

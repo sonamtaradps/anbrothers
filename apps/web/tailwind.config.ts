@@ -11,37 +11,43 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Industrial Obsidian
+        // Architectural White Design System
         background: {
-          primary: "#070B0E",
-          // Added for consistency with existing CSS
-          DEFAULT: "#070B0E",
+          DEFAULT: "#FFFFFF",
+          primary: "#FFFFFF",
         },
-        // Brushed Gunmetal surface
         surface: {
-          DEFAULT: "#0F161C",
-          border: "rgba(255,255,255,0.08)",
+          DEFAULT: "#F8FAFC",
+          border: "#E2E8F0",
         },
-        // Precision Teal brand accent
+        // Industrial Teal brand accent
         teal: {
           DEFAULT: "#0D9488",
           600: "#14B8A6",
         },
         // Safety Amber highlights
         amber: {
-          DEFAULT: "#F59E0B",
+          DEFAULT: "#D97706",
         },
-        // Dark mode variants
+        // Dark mode variants (kept for compatibility)
         dark: {
           background: "#070B0E",
           surface: "#0F161C",
           teal: "#0D9488",
           amber: "#F59E0B",
         },
+        // Light palette tokens
+        canvas: "#FFFFFF",
+        "primary-ink": "#0F172A",
+        "primary-ink-muted": "#475569",
+        "secondary-ink": "#64748B",
+        "surface-muted": "#F1F5F9",
+        "accent-lime": "#84CC16",
+        "accent-cyan": "#06B6D4",
       },
       fontFamily: {
         // Industrial display headings
-        display: ["Space Grotesk", "Syne", "sans-serif"],
+        display: ["Inter Tight", "Space Grotesk", "Syne", "sans-serif"],
         // Mobile readability
         sans: ["Plus Jakarta Sans", "Inter", "sans-serif"],
         // Technical specs and numbers
