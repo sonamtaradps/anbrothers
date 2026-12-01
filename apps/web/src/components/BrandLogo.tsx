@@ -34,11 +34,21 @@ export default function BrandLogo({
   variant = "default",
 }: BrandLogoProps) {
   return (
-    <div className={cn("flex flex-col items-center gap-1.5", className)}>
+    <div
+      className={cn(
+        "flex flex-col items-center gap-1.5 transition-transform duration-300 ease-out",
+        "perspective-[1000px]",
+        "hover:rotate-x-[8deg] hover:rotate-y-[-6deg] hover:scale-[1.02]",
+        className
+      )}
+      style={{
+        transformStyle: "preserve-3d",
+      } as React.CSSProperties}
+    >
       {/* ANB Monogram Emblem - Precision-engineered geometric interlocking I-beam / shield geometry */}
       <svg
         viewBox="0 0 120 120"
-        className={cn(sizeStyles[size], "select-none")}
+        className={cn(sizeStyles[size], "select-none transform-gpu", "transition-transform duration-300 ease-out")}
         fill="none"
         xmlns="http://www.w3.org/2000/svg"
         aria-hidden="true"
@@ -85,7 +95,7 @@ export default function BrandLogo({
       </svg>
 
       {/* Typography */}
-      <div className="flex flex-col items-center text-center leading-tight">
+      <div className="flex flex-col items-center text-center leading-tight transition-transform duration-300 ease-out">
         <span
           className={cn(
             "font-display font-bold tracking-[0.06em] text-[var(--color-foreground)]",

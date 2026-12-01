@@ -2,15 +2,12 @@
 
 import { useRef, useEffect, Suspense, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
-import { Environment, ContactShadows, Html, PresentationControls, Center, useGLTF } from "@react-three/drei";
+import { Environment, ContactShadows, PresentationControls, Center, Html } from "@react-three/drei";
 import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
 gsap.registerPlugin(ScrollTrigger);
-
-// Preload the GLTF model
-useGLTF.preload("/models/hero-assembly.glb");
 
 // Canvas Loader
 function CanvasLoader() {
@@ -22,46 +19,101 @@ function CanvasLoader() {
   );
 }
 
-// Model Component with PBR enhancement and spring physics
-function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
-  const groupRef = useRef<THREE.Group>(null);
-  const { scene } = useGLTF("/models/hero-assembly.glb");
+// Beveled Steel Specimen Model
+function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
+  const meshRef = useRef<THREE.Mesh>(null);
   const targetRotation = useRef({ x: 0, y: 0 });
   const currentRotation = useRef({ x: 0, y: 0 });
-  const [materialsEnhanced, setMaterialsEnhanced] = useState(false);
-  const [modelScale, setModelScale] = useState(1);
+  const [materialsReady, setMaterialsReady] = useState(false);
 
-  // Auto-fit model to fill ~72% of viewport
+  // Build beveled steel specimen geometry + materials on mount
   useEffect(() => {
-    if (!groupRef.current) return;
+    if (meshRef.current || materialsReady) return;
 
-    const box = new THREE.Box3().setFromObject(groupRef.current);
-    const size = new THREE.Vector3();
-    box.getSize(size);
-    const maxDim = Math.max(size.x, size.y, size.z);
-    const targetScale = 3.5 / maxDim; // Scale to fit ~72% of canvas
-    setModelScale(targetScale);
-  }, []);
+    // Beveled rectangular prism (pressure vessel flange cross-section)
+    const shape = new THREE.Shape();
+    const width = 2.0;
+    const height = 1.2;
+    const depth = 0.8;
+    const bevel = 0.12;
 
-  // Enhance materials once on mount
-  useEffect(() => {
-    if (!groupRef.current || materialsEnhanced) return;
+    shape.moveTo(-width / 2 + bevel, -height / 2);
+    shape.lineTo(width / 2 - bevel, -height / 2);
+    shape.quadraticCurveTo(width / 2, -height / 2, width / 2, -height / 2 + bevel);
+    shape.lineTo(width / 2, height / 2 - bevel);
+    shape.quadraticCurveTo(width / 2, height / 2, width / 2 - bevel, height / 2);
+    shape.lineTo(-width / 2 + bevel, height / 2);
+    shape.quadraticCurveTo(-width / 2, height / 2, -width / 2, height / 2 - bevel);
+    shape.lineTo(-width / 2, -height / 2 + bevel);
+    shape.quadraticCurveTo(-width / 2, -height / 2, -width / 2 + bevel, -height / 2);
 
-    groupRef.current.traverse((child) => {
-      if (child instanceof THREE.Mesh && child.material instanceof THREE.MeshStandardMaterial) {
-        const mat = child.material as THREE.MeshStandardMaterial;
-        mat.envMapIntensity = 1.35;
-        mat.roughness = 0.32;
-        mat.metalness = 0.45;
-        mat.needsUpdate = true;
-      }
+    const extrudeSettings: THREE.ExtrudeGeometryOptions = {
+      depth: depth,
+      bevelEnabled: true,
+      bevelSegments: 8,
+      bevelSize: bevel * 0.6,
+      bevelThickness: bevel * 0.6,
+      bevelOffset: 0,
+    };
+
+    const geometry = new THREE.ExtrudeGeometry(shape, extrudeSettings);
+    geometry.center();
+    geometry.computeVertexNormals();
+
+    // Deep Slate base with Industrial Teal & Safety Amber accents
+    const material = new THREE.MeshPhysicalMaterial({
+      color: new THREE.Color("#0F172A"),
+      metalness: 0.65,
+      roughness: 0.28,
+      clearcoat: 0.35,
+      clearcoatRoughness: 0.15,
+      envMapIntensity: 1.4,
+      reflectivity: 0.85,
+      ior: 2.5,
+      transmission: 0,
+      thickness: 0,
     });
-    setMaterialsEnhanced(true);
-  }, [materialsEnhanced]);
+
+    // Accent materials for edges/flanges
+    const accentMaterial = new THREE.MeshPhysicalMaterial({
+      color: new THREE.Color("#0D9488"),
+      metalness: 0.8,
+      roughness: 0.18,
+      clearcoat: 0.5,
+      clearcoatRoughness: 0.08,
+      envMapIntensity: 1.6,
+      reflectivity: 0.95,
+      ior: 2.8,
+    });
+
+    const highlightMaterial = new THREE.MeshPhysicalMaterial({
+      color: new THREE.Color("#D97706"),
+      metalness: 0.75,
+      roughness: 0.22,
+      clearcoat: 0.45,
+      clearcoatRoughness: 0.1,
+      envMapIntensity: 1.5,
+      reflectivity: 0.9,
+      ior: 2.6,
+    });
+
+    const materials = [material, accentMaterial, highlightMaterial];
+
+    const mesh = new THREE.Mesh(geometry, materials);
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    meshRef.current = mesh;
+    setMaterialsReady(true);
+
+    return () => {
+      geometry.dispose();
+      materials.forEach((m) => m.dispose());
+    };
+  }, [materialsReady]);
 
   // Spring-damped pointer tilt + scroll-driven rotation
   useFrame(() => {
-    if (!groupRef.current) return;
+    if (!meshRef.current) return;
 
     // Smooth rotation lerp for mouse interaction (spring physics)
     currentRotation.current.x += (targetRotation.current.x - currentRotation.current.x) * 0.08;
@@ -71,10 +123,8 @@ function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
     const scrollRotY = -0.35 + scrollProgress * 1.8;
     currentRotation.current.y += (scrollRotY - currentRotation.current.y) * 0.05;
 
-    if (groupRef.current) {
-      groupRef.current.rotation.x = currentRotation.current.x;
-      groupRef.current.rotation.y = currentRotation.current.y;
-    }
+    meshRef.current.rotation.x = currentRotation.current.x;
+    meshRef.current.rotation.y = currentRotation.current.y;
   });
 
   // Handle mouse move for interactive tilt
@@ -88,19 +138,12 @@ function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
 
   return (
     <Center>
-      <group
-        ref={groupRef}
-        name="hero-assembly"
-        scale={modelScale}
-        onPointerMove={handlePointerMove}
-      >
-        <primitive object={scene} />
-      </group>
+      <group ref={meshRef} name="steel-specimen" onPointerMove={handlePointerMove} />
     </Center>
   );
 }
 
-// Progress Rail Component (replaces boxed 01/02/03 grid)
+// Progress Rail Component
 function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
   const steps = [
     { id: "01", label: "Abrasive Sandblasting", threshold: 0 },
@@ -143,7 +186,6 @@ function ProgressRail({ scrollProgress }: { scrollProgress: number }) {
             <span className="whitespace-nowrap font-medium text-xs md:text-sm hidden sm:inline">
               {step.label}
             </span>
-            {/* Progress bar between steps */}
             {index < steps.length - 1 && (
               <div className="hidden md:block absolute -right-[calc(50%+1rem)] top-1/2 -translate-y-1/2 w-[calc(100%+2rem)] h-1 bg-slate-200 rounded-full overflow-hidden">
                 <div
@@ -206,8 +248,8 @@ function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
           color="#F8FAFC"
         />
 
-        {/* The loaded GLTF model with spring physics and scroll choreography */}
-        <HeroAssemblyModel scrollProgress={scrollProgress} />
+        {/* Procedural beveled steel specimen with spring physics and scroll choreography */}
+        <SteelSpecimen scrollProgress={scrollProgress} />
 
         {/* PresentationControls for click-drag inspection without hijacking page scroll */}
         <PresentationControls
@@ -228,7 +270,7 @@ export default function InteractiveIndustrialHero3D() {
   const canvasContainerRef = useRef<HTMLDivElement>(null);
   const [scrollProgress, setScrollProgress] = useState(0);
 
-  // ScrollTrigger setup for smooth 260vh scroll choreography
+  // ScrollTrigger setup for smooth 220vh scroll choreography
   useEffect(() => {
     const ctx: gsap.Context = gsap.context(() => {
       const container = canvasContainerRef.current;
@@ -252,7 +294,7 @@ export default function InteractiveIndustrialHero3D() {
     <section
       ref={canvasContainerRef}
       id="hero-3d"
-      className="relative h-[260vh] w-full"
+      className="relative min-h-[220vh] w-full"
       aria-label="Interactive Industrial Hero"
     >
       {/* Sticky viewport with 3D canvas on right, content on left */}
@@ -309,7 +351,7 @@ export default function InteractiveIndustrialHero3D() {
         {/* RIGHT COLUMN - True 60fps 3D Interactive Hero Assembly */}
         <div className="flex-1 lg:w-1/2 relative">
           <div className="absolute inset-0 flex items-center justify-center p-4 md:p-8 lg:p-12">
-            <div className="relative rounded-2xl border border-slate-200 bg-gradient-to-b from-slate-50 to-slate-100/90 shadow-[0_20px_40px_-12px_rgba(15,23,42,0.08)] overflow-hidden w-full h-full max-w-full">
+            <div className="relative rounded-2xl border border-slate-200 bg-gradient-to-b from-slate-50 to-slate-100/90 shadow-[0_20px_40px_-12px_rgba(15,23,42,0.08)] overflow-hidden w-full h-[340px] sm:h-[440px] lg:h-[540px]">
               <Hero3DCanvas scrollProgress={scrollProgress} />
 
               {/* Clean footer bar at bottom - outside Canvas */}

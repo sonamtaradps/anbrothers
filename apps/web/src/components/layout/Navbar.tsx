@@ -119,10 +119,11 @@ export default function Navbar() {
         {/* Mobile Navigation */}
         <div
           className={cn(
+            "lg:static lg:shadow-none lg:border-none lg:bg-transparent lg:backdrop-blur-none",
             "lg:hidden",
             "absolute inset-x-0 top-full border-b border-[var(--color-border)] bg-[var(--color-background)]/95 backdrop-blur-md shadow-lg",
             "transition-all duration-300",
-            mobileMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 -translate-y-2 pointer-events-none"
+            mobileMenuOpen ? "opacity-100 translate-y-0" : "opacity-0 translate-y-[-100%] pointer-events-none"
           )}
         >
           <nav className="flex flex-col p-6 gap-4">
