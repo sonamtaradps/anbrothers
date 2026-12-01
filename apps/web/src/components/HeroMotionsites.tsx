@@ -7,7 +7,7 @@ import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import { EffectComposer, Bloom, DepthOfField, ToneMapping, RenderPass } from "@react-three/postprocessing";
+import { EffectComposer, RenderPass, ToneMapping, Bloom, DepthOfField } from "@react-three/postprocessing";
 
 // ============================================
 // SMOOTH SCROLL (Lenis) - Motionsites pattern
@@ -451,7 +451,7 @@ function PostProcessingEffects() {
   return (
     <EffectComposer multisampling={8}>
       <RenderPass />
-      <ToneMapping mode={ToneMapping.ACESFilmic} exposure={1.1} />
+      <ToneMapping mode={1} exposure={1.1} />
       <Bloom
         intensity={0.35}
         mipmapBlur={true}
@@ -465,8 +465,7 @@ function PostProcessingEffects() {
         focalLength={0.025}
         fstop={2.8}
         bokehScale={2.5}
-        width={128}
-        height={128}
+        resolution={128}
       />
     </EffectComposer>
   );
@@ -478,12 +477,10 @@ function PostProcessingEffects() {
 function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const [width, setWidth] = useState(0);
-  const [height, setHeight] = useState(0);
 
   useEffect(() => {
     const handleResize = () => {
       setWidth(window.innerWidth);
-      setHeight(window.innerHeight);
     };
     handleResize();
     window.addEventListener("resize", handleResize);
@@ -496,11 +493,11 @@ function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
     <ModelErrorBoundary fallback={<CanvasLoader />}>
       <Canvas
         ref={canvasRef}
-        dpr={isMobile ? [1, 1.5] : [1, 2]}
-        gl={{ antialias: true, powerPreference: "high-performance", preserveDrawingBuffer: false }}
-        camera={{ position: [0, 0.45, 4.5], fov: 28 }}
-        shadows
-        onCreated={({ gl }) => gl.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.5 : 2))}
+        dpr={isMobile ? [1, 1.3] : [1, 2]}
+        gl={{ antialias: !isMobile, powerPreference: "high-performance", preserveDrawingBuffer: false }}
+        camera={{ position: [0, 0.45, 4.5], fov: isMobile ? 32 : 28 }}
+        shadows={!isMobile}
+        onCreated={({ gl }) => gl.setPixelRatio(Math.min(window.devicePixelRatio, isMobile ? 1.3 : 2))}
       >
         <Suspense fallback={<CanvasLoader />}>
           {/* Animated background shader - industrial floor */}
@@ -510,7 +507,7 @@ function Hero3DCanvas({ scrollProgress }: { scrollProgress: number }) {
           </mesh>
 
           {/* Lighting - Cinematic studio setup */}
-          <ambientLight intensity={0.4} color="#ffffff" />
+          <ambientLight intensity={isMobile ? 0.5 : 0.4} color="#ffffff" />
 
           {/* Key light - bright studio from upper right */}
           <directionalLight
