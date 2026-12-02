@@ -115,11 +115,6 @@ function AnimatedLogo({ scrollProgress, isMobile }: { scrollProgress: number; is
       >
         <mesh geometry={new THREE.BoxGeometry(1.05, 0.25, 0.1)} material={logoMaterial} />
         <mesh position={[0, -0.12, 0]} geometry={new THREE.BoxGeometry(0.7, 0.06, 0.06)} material={accentMaterial} />
-        <mesh
-          position={[0, -0.24, -0.06]}
-          geometry={new THREE.PlaneGeometry(2.2, 1.3)}
-          material={new THREE.MeshBasicMaterial({ color: "#1E293B", opacity: 0.06, transparent: true })}
-        />
       </group>
     </Center>
   );
@@ -127,7 +122,7 @@ function AnimatedLogo({ scrollProgress, isMobile }: { scrollProgress: number; is
 
 // Hero Assembly Model from GLB with normalized scale
 function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
-  const gltf = useGLTF("/models/hero-assembly.glb") as unknown as { scene: THREE.Group };
+  const gltf = useGLTF("/models/plant-isometric.glb") as unknown as { scene: THREE.Group };
   if (!gltf?.scene) return <SteelSpecimen scrollProgress={scrollProgress} />;
   const scene = gltf.scene;
   const groupRef = useRef<THREE.Group>(null);
@@ -281,38 +276,6 @@ function Hero3DCanvas({ scrollProgress, isMobile }: { scrollProgress: number; is
         onCreated={({ gl }) => gl.setPixelRatio(Math.min(window.devicePixelRatio, 1.5))}
       >
         <Suspense fallback={<CanvasLoader />}>
-          {/* Animated background shader */}
-          <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -1.1, 0]}>
-            <planeGeometry args={[14, 8]} />
-            <shaderMaterial
-              args={[{
-                uniforms: {
-                  uScroll: { value: scrollProgress },
-                  uTime: { value: 0 },
-                },
-                vertexShader: `
-                  varying vec2 vUv;
-                  void main() {
-                    vUv = uv;
-                    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1);
-                  }
-                `,
-                fragmentShader: `
-                  varying vec2 vUv;
-                  uniform float uScroll;
-                  uniform float uTime;
-                  void main() {
-                    vec3 base = mix(vec3(0.08,0.12,0.18), vec3(0.03,0.07,0.12), uScroll);
-                    float noise = sin(vUv.x*5.0+uTime)*0.01*(1.0-uScroll);
-                    gl_FragColor = vec4(base+vec3(noise)*0.1, 1.0);
-                  }
-                `,
-                transparent: true,
-                side: THREE.DoubleSide,
-              }]}
-            />
-          </mesh>
-
           {/* Lighting - mobile optimized */}
           <ambientLight intensity={isMobile ? 0.9 : 0.5} color="#ffffff" />
           <directionalLight
@@ -386,14 +349,7 @@ function ProgressRail({ scrollProgress, isMobile }: { scrollProgress: number; is
             <span className="whitespace-nowrap font-medium text-xs md:text-sm hidden sm:inline">
               {step.label}
             </span>
-            {index < steps.length - 1 && (
-              <div className="hidden md:block absolute -right-[calc(50%+0.75rem)] top-1/2 -translate-y-1/2 w-[calc(100%+1.5rem)] h-1 bg-slate-200 rounded-full overflow-hidden">
-                <div
-                  className="h-full bg-[var(--color-primary)] transition-all duration-300"
-                  style={{ width: `${progressToNext * 100}%` }}
-                />
-              </div>
-            )}
+            {/* Connecting line between steps - removed for cleaner mobile layout */}
           </div>
         );
       })}
@@ -431,7 +387,7 @@ export default function Hero3DInteractive() {
         start: "top top",
         end: "bottom top",
         scrub: 1,
-        immediateRender: false,
+        immediateRender: true,
         onUpdate: (self) => {
           setScrollProgress(self.progress);
           const loader = document.getElementById("hero-loader-progress");

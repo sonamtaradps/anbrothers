@@ -3,8 +3,8 @@
 import { cn } from "@workspace/ui/lib/utils"
 import dynamic from "next/dynamic"
 import NorvaLoader from "@/components/NorvaLoader"
+import VideoChoreographyHero from "@/components/VideoChoreographyHero"
 
-const HeroVideoScrubber = dynamic(() => import("@/components/HeroVideoScrubber"), { ssr: false })
 const AuthorityMetricsRail = dynamic(() => import("@/components/sections/AuthorityMetricsRail"), { ssr: false })
 const ClientsShowcase = dynamic(() => import("@/components/sections/ClientsShowcase"), { ssr: false })
 const ServicesCards = dynamic(() => import("@/components/sections/ServicesCards"), { ssr: false })
@@ -16,8 +16,8 @@ export default function Page() {
       {/* NORVA Loader Overlay */}
       <NorvaLoader />
 
-      {/* Section 1: Cinematic Video Scrubber Hero */}
-      <HeroVideoScrubber />
+      {/* Section 1: Video-Choreography Hero - Cinematic Drone Glide */}
+      <VideoChoreographyHero />
 
       {/* Section 2: Authority Metrics Rail */}
       <div id="metrics" tabIndex={-1}><AuthorityMetricsRail /></div>

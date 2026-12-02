@@ -1,13 +1,13 @@
 // "use client" is automatically added by Next.js for client components
 
-import React, { useRef, useEffect, useState, useMemo, useCallback, createContext, useContext } from "react";
-import { Canvas, useFrame, useThree, useLoader } from "@react-three/fiber";
+import React, { useRef, useEffect, useState, useMemo, useCallback, createContext, useContext, Suspense } from "react";
+import { Canvas, useFrame, useThree } from "@react-three/fiber";
 import { ContactShadows, Center, Html, useGLTF, PresentationControls } from "@react-three/drei";
 import * as THREE from "three";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import Lenis from "lenis";
-import { EffectComposer, RenderPass, ToneMapping, Bloom, DepthOfField } from "@react-three/postprocessing";
+import { EffectComposer, ToneMapping, Bloom, DepthOfField } from "@react-three/postprocessing";
 
 // ============================================
 // SMOOTH SCROLL (Lenis) - Motionsites pattern
@@ -21,23 +21,17 @@ function initLenis(): Lenis | null {
   lenisInstance = new Lenis({
     duration: 1.2,
     easing: (t: number) => Math.min(1, 1.001 - Math.pow(2, -10 * t)),
-    direction: "vertical",
-    gestureDirection: "vertical",
-    smooth: true,
-    mouseMultiplier: 1,
-    smoothTouch: false,
+    orientation: "vertical",
+    gestureOrientation: "vertical",
+    autoRaf: true,
     touchMultiplier: 2,
-    infinite: false,
   });
 
   // Sync Lenis with ScrollTrigger
   lenisInstance.on("scroll", ScrollTrigger.update);
 
-  // Connect Lenis to GSAP ticker
-  gsap.ticker.add((time: number) => {
-    lenisInstance?.raf(time * 1000);
-  });
-  gsap.ticker.lagSmoothing(0);
+  // Sync Lenis with ScrollTrigger
+  lenisInstance.on("scroll", ScrollTrigger.update);
 
   return lenisInstance;
 }
@@ -47,9 +41,6 @@ function destroyLenis() {
     lenisInstance.destroy();
     lenisInstance = null;
   }
-  gsap.ticker.remove((time: number) => {
-    lenisInstance?.raf(time * 1000);
-  });
 }
 
 // ============================================
@@ -211,13 +202,14 @@ function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
 
     // Extract and register named nodes for choreography
     clone.traverse((child) => {
-      if (child.isMesh && child.name) {
-        const ref = { current: child as THREE.Mesh } as React.RefObject<THREE.Mesh>;
+      if ((child as THREE.Mesh).isMesh && child.name) {
+        const mesh = child as THREE.Mesh;
+        const ref = { current: mesh } as React.RefObject<THREE.Mesh>;
         registerNode(child.name, ref);
 
         // Store original materials for highlight restoration
-        const mats = Array.isArray(child.material) ? child.material : [child.material];
-        originalMaterials.set(child.name, mats.map(m => m.clone()));
+        const mats = Array.isArray(mesh.material) ? mesh.material : [mesh.material];
+        originalMaterials.set(child.name, mats.map((m) => m.clone()));
       }
     });
 
@@ -303,12 +295,14 @@ function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
         if (orig) {
           materials.forEach((mat, i) => {
             if (mat instanceof THREE.MeshPhysicalMaterial || mat instanceof THREE.MeshStandardMaterial) {
-              const o = orig[i];
-              mat.emissiveIntensity = o.emissiveIntensity || 0;
-              mat.emissive.copy(o.emissive);
-              mat.metalness = o.metalness;
-              mat.roughness = o.roughness;
-              mat.needsUpdate = true;
+              const o = orig[i] as THREE.MeshPhysicalMaterial | THREE.MeshStandardMaterial;
+              if (o) {
+                mat.emissiveIntensity = o.emissiveIntensity || 0;
+                mat.emissive.copy(o.emissive);
+                mat.metalness = o.metalness;
+                mat.roughness = o.roughness;
+                mat.needsUpdate = true;
+              }
             }
           });
         }
@@ -320,18 +314,19 @@ function HeroAssemblyModel({ scrollProgress }: { scrollProgress: number }) {
     cameraRef.current = camera;
 
     // Smooth camera position transitions based on scroll thresholds
+    const currentFov = (camera as THREE.PerspectiveCamera).fov;
     if (scrollProgress < 0.33) {
       // Focus on overall assembly
       camera.position.lerp(new THREE.Vector3(0, 0.45, 4.5), 0.05);
-      camera.fov = THREE.MathUtils.lerp(camera.fov, 28, 0.05);
+      (camera as THREE.PerspectiveCamera).fov = THREE.MathUtils.lerp(currentFov, 28, 0.05);
     } else if (scrollProgress < 0.66) {
       // Dolly in to vessel/coating area
       camera.position.lerp(new THREE.Vector3(1.2, 0.6, 3.2), 0.05);
-      camera.fov = THREE.MathUtils.lerp(camera.fov, 22, 0.05);
+      (camera as THREE.PerspectiveCamera).fov = THREE.MathUtils.lerp(currentFov, 22, 0.05);
     } else {
       // Pull back slightly for execution view
       camera.position.lerp(new THREE.Vector3(-0.8, 0.8, 3.8), 0.05);
-      camera.fov = THREE.MathUtils.lerp(camera.fov, 25, 0.05);
+      (camera as THREE.PerspectiveCamera).fov = THREE.MathUtils.lerp(currentFov, 25, 0.05);
     }
     camera.updateProjectionMatrix();
   });
@@ -450,22 +445,21 @@ function SteelSpecimen({ scrollProgress }: { scrollProgress: number }) {
 function PostProcessingEffects() {
   return (
     <EffectComposer multisampling={8}>
-      <RenderPass />
-      <ToneMapping mode={1} exposure={1.1} />
+      <ToneMapping mode={1} />
       <Bloom
         intensity={0.35}
         mipmapBlur={true}
         luminanceThreshold={0.6}
         luminanceSmoothing={0.025}
         radius={0.6}
-        distinguishable={true}
+        opacity={0.35}
       />
       <DepthOfField
-        focalDistance={4.5}
+        focusDistance={4.5}
+        focusRange={2.8}
         focalLength={0.025}
-        fstop={2.8}
         bokehScale={2.5}
-        resolution={128}
+        resolutionScale={128}
       />
     </EffectComposer>
   );
@@ -696,12 +690,10 @@ export default function HeroMotionsites() {
     });
   }, []);
 
-  // Apply Lenis to scroll container
+  // Apply Lenis to scroll container - no manual raf needed with autoRaf: true
   useEffect(() => {
-    if (typeof window !== "undefined" && lenisInstance) {
-      lenisInstance.syncScroll();
-    }
-  }, [lenisInstance]);
+    // Lenis autoRaf handles the requestAnimationFrame loop
+  }, []);
 
   return (
     <AssemblyNodesContext.Provider value={assemblyContext}>
